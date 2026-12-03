@@ -1,0 +1,15 @@
+:root {
+  --eto-stroke-width-none: var(--eto-scale-00);
+  --eto-stroke-width-xs: var(--eto-scale-10);
+  --eto-stroke-width-sm: var(--eto-scale-20);
+  --eto-stroke-width-md: var(--eto-scale-40);
+  --eto-stroke-width-lg: var(--eto-scale-80);
+
+  --eto-stroke-radius-none: var(--eto-scale-00);
+  --eto-stroke-radius-xs: var(--eto-scale-20);
+  --eto-stroke-radius-sm: var(--eto-scale-40);
+  --eto-stroke-radius-md: var(--eto-scale-80);
+  --eto-stroke-radius-lg: var(--eto-scale-160);
+  --eto-stroke-radius-x-lg: var(--eto-scale-640);
+  --eto-stroke-radius-rounded: var(--eto-scale-1200);
+}

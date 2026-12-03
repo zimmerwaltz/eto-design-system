@@ -1,0 +1,23 @@
+:root {
+  --eto-color-text-primary: var(--eto-c-text-color-dark-0);
+  --eto-color-text-secondary: var(--eto-c-text-color-dark-1);
+  --eto-color-text-subtle: var(--eto-c-text-color-dark-2);
+  --eto-color-text-inverse: var(--eto-c-text-color-light-0);
+  --eto-color-text-inverse-subtle: var(--eto-c-text-color-light-1);
+  --eto-color-surface: var(--eto-c-surface-color-light-0);
+  --eto-color-surface-subtle: var(--eto-c-surface-color-light-1);
+  --eto-color-surface-strong: var(--eto-c-surface-color-light-2);
+  --eto-color-surface-inverse: var(--eto-c-surface-color-dark-0);
+  --eto-color-surface-inverse-raised: var(--eto-c-surface-color-dark-1);
+  --eto-color-border: var(--eto-c-stroke-color-dark-0);
+  --eto-color-border-strong: var(--eto-c-stroke-color-dark-1);
+  --eto-color-accent: var(--eto-c-text-color-primary-default);
+  --eto-color-accent-surface: var(--eto-c-surface-color-primary-default);
+  --eto-color-accent-soft: var(--eto-c-surface-color-primary-default-subtle-hover);
+  --eto-color-success: var(--eto-c-text-color-success-default);
+  --eto-color-success-soft: var(--eto-c-surface-color-success-default-subtle-hover);
+  --eto-color-warning: var(--eto-c-text-color-warning-default);
+  --eto-color-warning-soft: var(--eto-c-surface-color-warning-default-subtle-hover);
+  --eto-color-error: var(--eto-c-text-color-error-default);
+  --eto-color-error-soft: var(--eto-c-surface-color-error-default-subtle-hover);
+}

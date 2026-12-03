@@ -1,0 +1,318 @@
+html {
+  font-family: var(--eto-font-family-primary);
+  font-size: 100%;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body,
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+body {
+  color: var(--eto-color-text-primary);
+  font-size: var(--eto-font-body-lg-size);
+  font-weight: var(--eto-font-weight-regular);
+  letter-spacing: var(--eto-font-letter-spacing-default);
+  line-height: var(--eto-font-body-lg-line-height);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: var(--eto-spacing-00);
+  color: var(--eto-color-text-primary);
+  font-weight: var(--eto-font-weight-medium);
+  letter-spacing: var(--eto-font-letter-spacing-default);
+}
+
+h1 {
+  font-size: var(--eto-font-heading-h1-size);
+  line-height: var(--eto-font-heading-h1-line-height);
+}
+
+h2 {
+  font-size: var(--eto-font-heading-h2-size);
+  line-height: var(--eto-font-heading-h2-line-height);
+}
+
+h3 {
+  font-size: var(--eto-font-heading-h3-size);
+  line-height: var(--eto-font-heading-h3-line-height);
+}
+
+h4 {
+  font-size: var(--eto-font-heading-h4-size);
+  line-height: var(--eto-font-heading-h4-line-height);
+}
+
+h5 {
+  font-size: var(--eto-font-heading-h5-size);
+  line-height: var(--eto-font-heading-h5-line-height);
+}
+
+h6 {
+  font-size: var(--eto-font-heading-h6-size);
+  line-height: var(--eto-font-heading-h6-line-height);
+}
+
+p {
+  margin: var(--eto-spacing-00);
+}
+
+strong {
+  font-weight: var(--eto-font-weight-bold);
+}
+
+small {
+  font-size: var(--eto-font-body-xs-size);
+  line-height: var(--eto-font-body-xs-line-height);
+}
+
+.eto-heading-h1 {
+  font-size: var(--eto-font-heading-h1-size);
+  line-height: var(--eto-font-heading-h1-line-height);
+}
+
+.eto-heading-h2 {
+  font-size: var(--eto-font-heading-h2-size);
+  line-height: var(--eto-font-heading-h2-line-height);
+}
+
+.eto-heading-h3 {
+  font-size: var(--eto-font-heading-h3-size);
+  line-height: var(--eto-font-heading-h3-line-height);
+}
+
+.eto-heading-h4 {
+  font-size: var(--eto-font-heading-h4-size);
+  line-height: var(--eto-font-heading-h4-line-height);
+}
+
+.eto-heading-h5 {
+  font-size: var(--eto-font-heading-h5-size);
+  line-height: var(--eto-font-heading-h5-line-height);
+}
+
+.eto-heading-h6 {
+  font-size: var(--eto-font-heading-h6-size);
+  line-height: var(--eto-font-heading-h6-line-height);
+}
+
+.eto-heading-h1,
+.eto-heading-h2,
+.eto-heading-h3,
+.eto-heading-h4,
+.eto-heading-h5,
+.eto-heading-h6 {
+  font-weight: var(--eto-font-weight-medium);
+  letter-spacing: var(--eto-font-letter-spacing-default);
+}
+
+.eto-heading-h1-light,
+.eto-heading-h2-light,
+.eto-heading-h3-light,
+.eto-heading-h4-light,
+.eto-heading-h5-light,
+.eto-heading-h6-light {
+  font-weight: var(--eto-font-weight-light);
+  letter-spacing: var(--eto-font-letter-spacing-default);
+}
+
+.eto-heading-h1-light {
+  font-size: var(--eto-font-heading-h1-size);
+  line-height: var(--eto-font-heading-h1-line-height);
+}
+
+.eto-heading-h2-light {
+  font-size: var(--eto-font-heading-h2-size);
+  line-height: var(--eto-font-heading-h2-line-height);
+}
+
+.eto-heading-h3-light {
+  font-size: var(--eto-font-heading-h3-size);
+  line-height: var(--eto-font-heading-h3-line-height);
+}
+
+.eto-heading-h4-light {
+  font-size: var(--eto-font-heading-h4-size);
+  line-height: var(--eto-font-heading-h4-line-height);
+}
+
+.eto-heading-h5-light {
+  font-size: var(--eto-font-heading-h5-size);
+  line-height: var(--eto-font-heading-h5-line-height);
+}
+
+.eto-heading-h6-light {
+  font-size: var(--eto-font-heading-h6-size);
+  line-height: var(--eto-font-heading-h6-line-height);
+}
+
+.eto-body-base,
+.eto-body-base-light,
+.eto-body-base-medium {
+  font-size: var(--eto-font-body-lg-size);
+  letter-spacing: var(--eto-font-letter-spacing-default);
+  line-height: var(--eto-font-body-lg-line-height);
+}
+
+.eto-body-base,
+.eto-body-base-light,
+.eto-body-sm,
+.eto-body-small,
+.eto-body-small-light,
+.eto-body-xs,
+.eto-body-xs-light {
+  font-weight: var(--eto-font-weight-regular);
+}
+
+.eto-body-base-medium,
+.eto-body-small-medium,
+.eto-body-xs-medium,
+.eto-display-xs-medium,
+.eto-caption {
+  font-weight: var(--eto-font-weight-medium);
+}
+
+.eto-body-small,
+.eto-body-small-medium,
+.eto-body-small-light,
+.eto-body-sm {
+  font-size: var(--eto-font-body-sm-size);
+  letter-spacing: var(--eto-font-letter-spacing-default);
+  line-height: var(--eto-font-body-sm-line-height);
+}
+
+.eto-body-xs,
+.eto-body-xs-light,
+.eto-body-xs-medium,
+.eto-display-xs-medium {
+  font-size: var(--eto-font-body-xs-size);
+  letter-spacing: var(--eto-font-letter-spacing-default);
+  line-height: var(--eto-font-body-xs-line-height);
+}
+
+.eto-display-mobile,
+.eto-display-tablet,
+.eto-display-desktop {
+  font-weight: var(--eto-font-weight-bold);
+  letter-spacing: var(--eto-font-letter-spacing-default);
+}
+
+.eto-display-mobile {
+  font-size: var(--eto-font-display-mobile-size);
+  line-height: var(--eto-font-display-mobile-line-height);
+}
+
+.eto-display-tablet {
+  font-size: var(--eto-font-display-tablet-size);
+  line-height: var(--eto-font-display-tablet-line-height);
+}
+
+.eto-display-desktop {
+  font-size: var(--eto-font-display-desktop-size);
+  line-height: var(--eto-font-display-desktop-line-height);
+}
+
+.eto-display {
+  font-size: var(--eto-font-display-mobile-size);
+  font-weight: var(--eto-font-weight-bold);
+  letter-spacing: var(--eto-font-letter-spacing-default);
+  line-height: var(--eto-font-display-mobile-line-height);
+}
+
+.eto-action-base,
+.eto-action-underline,
+.eto-action-small,
+.eto-action-small-underline,
+.eto-action-xs,
+.eto-action-xs-underline,
+.eto-action-button-bold {
+  font-weight: var(--eto-font-weight-bold);
+  letter-spacing: var(--eto-font-letter-spacing-default);
+}
+
+.eto-action-base,
+.eto-action-underline {
+  font-size: var(--eto-font-body-lg-size);
+  line-height: var(--eto-font-body-lg-line-height);
+}
+
+.eto-action-small,
+.eto-action-small-underline,
+.eto-action-button-bold {
+  font-size: var(--eto-font-body-sm-size);
+  line-height: var(--eto-font-body-sm-line-height);
+}
+
+.eto-action-xs,
+.eto-action-xs-underline,
+.eto-action-error-small {
+  font-size: var(--eto-font-body-xs-size);
+  line-height: var(--eto-font-body-xs-line-height);
+}
+
+.eto-action-error-small {
+  font-weight: var(--eto-font-weight-regular);
+  letter-spacing: var(--eto-font-letter-spacing-default);
+}
+
+.eto-action-underline,
+.eto-action-small-underline,
+.eto-action-xs-underline {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.eto-caption {
+  font-size: var(--eto-font-caption-sm-size);
+  font-weight: var(--eto-font-weight-medium);
+  letter-spacing: var(--eto-font-letter-spacing-default);
+  line-height: var(--eto-font-caption-sm-line-height);
+  text-transform: uppercase;
+}
+
+.eto-caption-md {
+  font-size: var(--eto-font-caption-md-size);
+  line-height: var(--eto-font-caption-md-line-height);
+}
+
+.eto-caption-sm {
+  font-size: var(--eto-font-caption-sm-size);
+  line-height: var(--eto-font-caption-sm-line-height);
+}
+
+.eto-caption-xs {
+  font-size: var(--eto-font-caption-xs-size);
+  line-height: var(--eto-font-caption-xs-line-height);
+}
+
+.eto-caption-md,
+.eto-caption-sm,
+.eto-caption-xs {
+  font-weight: var(--eto-font-weight-medium);
+  letter-spacing: var(--eto-font-letter-spacing-default);
+  text-transform: uppercase;
+}
+
+@media (min-width: 48rem) {
+  .eto-display {
+    font-size: var(--eto-font-display-tablet-size);
+    line-height: var(--eto-font-display-tablet-line-height);
+  }
+}
+
+@media (min-width: 85.375rem) {
+  .eto-display {
+    font-size: var(--eto-font-display-desktop-size);
+    line-height: var(--eto-font-display-desktop-line-height);
+  }
+}

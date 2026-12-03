@@ -1,0 +1,7 @@
+:root {
+  --eto-screen-width-max: 120rem;
+  --eto-screen-height-max: 67.5rem;
+  --eto-container-width-max: 112rem;
+  --eto-dialog-width-sm: 37.5rem;
+  --eto-dialog-width-lg: 75rem;
+}

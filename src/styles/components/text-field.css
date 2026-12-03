@@ -1,0 +1,124 @@
+.eto-text-field {
+  position: relative;
+  display: flex;
+  width: 250px;
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--eto-spacing-40);
+}
+
+.eto-text-field__label {
+  display: flex;
+  min-height: var(--eto-scale-200);
+  align-items: center;
+  gap: var(--eto-spacing-40);
+  color: var(--eto-c-text-color-dark-1);
+  font-family: var(--eto-font-family-primary);
+  font-size: var(--eto-font-body-sm-size);
+  font-weight: var(--eto-font-weight-medium);
+  line-height: var(--eto-font-body-sm-line-height);
+}
+
+.eto-text-field__required {
+  color: var(--eto-c-text-color-error-default);
+}
+
+.eto-text-field__tooltip {
+  display: inline-flex;
+  align-items: center;
+}
+
+.eto-text-field__control {
+  display: flex;
+  height: var(--eto-scale-500);
+  align-items: center;
+  border: var(--eto-stroke-width-xs) solid var(--eto-c-stroke-color-dark-1);
+  border-radius: var(--eto-stroke-radius-sm);
+  background-color: var(--eto-c-surface-color-light-0);
+  overflow: hidden;
+}
+
+.eto-text-field__input {
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  border: 0;
+  outline: 0;
+  padding: var(--eto-spacing-80) var(--eto-spacing-160);
+  background: transparent;
+  color: var(--eto-c-text-color-dark-0);
+  font-family: var(--eto-font-family-primary);
+  font-size: var(--eto-font-body-sm-size);
+  font-weight: var(--eto-font-weight-regular);
+  line-height: var(--eto-font-body-sm-line-height);
+}
+
+.eto-text-field__input:focus-visible {
+  outline: 0;
+}
+
+.eto-text-field__input::placeholder {
+  color: var(--eto-c-text-color-placeholder-default);
+  opacity: 1;
+}
+
+.eto-text-field--hover-placeholder .eto-text-field__control,
+.eto-text-field--hover-filled .eto-text-field__control {
+  border-width: var(--eto-stroke-width-sm);
+}
+
+.eto-text-field--focus-placeholder .eto-text-field__control,
+.eto-text-field--focus-filled .eto-text-field__control,
+.eto-text-field__control:focus-within {
+  border-color: var(--eto-c-stroke-color-primary-default);
+}
+
+.eto-text-field--error-placeholder .eto-text-field__control,
+.eto-text-field--error-filled .eto-text-field__control {
+  border-color: var(--eto-c-text-color-error-default);
+}
+
+.eto-text-field__error {
+  margin: 0;
+  color: var(--eto-c-text-color-error-default);
+  font-family: var(--eto-font-family-primary);
+  font-size: var(--eto-font-body-xs-size);
+  line-height: var(--eto-font-body-xs-line-height);
+}
+
+.eto-text-field--disabled .eto-text-field__control {
+  border-color: var(--eto-c-stroke-color-disabled-default);
+  background-color: var(--eto-c-surface-color-disabled-default);
+}
+
+.eto-text-field--disabled .eto-text-field__input,
+.eto-text-field--disabled .eto-text-field__input::placeholder {
+  color: var(--eto-c-text-color-disabled-default);
+  -webkit-text-fill-color: var(--eto-c-text-color-disabled-default);
+  opacity: 1;
+  cursor: not-allowed;
+}
+
+.eto-text-field__dropdown {
+  position: absolute;
+  z-index: 3;
+  top: 79px;
+  left: 0;
+  width: 250px;
+  overflow: hidden;
+  border: var(--eto-stroke-width-xs) solid var(--eto-c-stroke-color-dark-0);
+  border-radius: var(--eto-stroke-radius-sm);
+  background-color: var(--eto-c-surface-color-light-0);
+  box-shadow: var(--eto-effect-drop-shadow-4dp);
+}
+
+.eto-text-field__option {
+  display: flex;
+  height: var(--eto-scale-400);
+  align-items: center;
+  padding: 0 var(--eto-spacing-160);
+  color: var(--eto-c-text-color-dark-0);
+  font-family: var(--eto-font-family-primary);
+  font-size: var(--eto-font-body-sm-size);
+  line-height: var(--eto-font-body-sm-line-height);
+}

@@ -1,0 +1,10 @@
+:root {
+  --eto-icon-size-xxs: var(--eto-scale-80);
+  --eto-icon-size-xs: var(--eto-scale-160);
+  --eto-icon-size-sm: var(--eto-scale-200);
+  --eto-icon-size-md: var(--eto-scale-240);
+  --eto-icon-size-lg: var(--eto-scale-320);
+  --eto-icon-size-xl: var(--eto-scale-400);
+  --eto-icon-size-xxl: var(--eto-scale-560);
+  --eto-icon-size-xxxl: var(--eto-scale-640);
+}

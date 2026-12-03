@@ -1,0 +1,324 @@
+.eto-button {
+  display: inline-flex;
+  height: var(--eto-scale-500);
+  min-height: var(--eto-scale-500);
+  align-items: center;
+  justify-content: center;
+  gap: var(--eto-spacing-80);
+  padding: var(--eto-spacing-00) var(--eto-spacing-160);
+  border: var(--eto-stroke-width-xs) solid var(--eto-c-stroke-color-primary-default);
+  border-radius: var(--eto-stroke-radius-sm);
+  background-color: var(--eto-c-surface-color-primary-default);
+  color: var(--eto-c-text-color-light-0);
+  box-shadow: var(--eto-effect-drop-shadow-2dp);
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.eto-button--large {
+  height: var(--eto-scale-500);
+  min-height: var(--eto-scale-500);
+}
+
+.eto-button--regular {
+  height: var(--eto-scale-400);
+  min-height: var(--eto-scale-400);
+}
+
+.eto-button--small {
+  height: var(--eto-scale-320);
+  min-height: var(--eto-scale-320);
+}
+
+.eto-button:hover:not(:disabled),
+.eto-button--hover:not(:disabled) {
+  border-color: var(--eto-c-stroke-color-primary-default-hover);
+  background-color: var(--eto-c-surface-color-primary-default-hover);
+}
+
+.eto-button:active:not(:disabled),
+.eto-button--pressed:not(:disabled) {
+  border-color: var(--eto-c-stroke-color-primary-default-hover);
+  background-color: var(--eto-c-surface-color-primary-default-hover);
+  box-shadow: var(--eto-effect-inner-shadow-2dp);
+}
+
+.eto-button:focus-visible,
+.eto-button--focused:not(:disabled) {
+  border: var(--eto-stroke-width-sm) solid var(--eto-c-stroke-color-focus-default);
+  background-color: var(--eto-c-surface-color-primary-default-hover);
+  outline: none;
+}
+
+.eto-button:focus-visible {
+  border-color: var(--eto-c-stroke-color-focus-default);
+}
+
+.eto-button:disabled,
+.eto-button--disabled {
+  border-color: var(--eto-c-stroke-color-disabled-default);
+  background-color: var(--eto-c-surface-color-disabled-default);
+  color: var(--eto-c-text-color-disabled-default);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.eto-button--secondary {
+  border-color: var(--eto-c-stroke-color-dark-0);
+  background-color: var(--eto-c-surface-color-light-0);
+  color: var(--eto-c-text-color-primary-default);
+  box-shadow: var(--eto-effect-drop-shadow-2dp);
+}
+
+.eto-button--secondary:hover:not(:disabled),
+.eto-button--secondary.eto-button--hover:not(:disabled) {
+  border-color: var(--eto-c-stroke-color-dark-0);
+  background-color: var(--eto-c-surface-color-primary-default-subtle);
+  color: var(--eto-c-text-color-primary-default);
+}
+
+.eto-button--secondary:active:not(:disabled),
+.eto-button--secondary.eto-button--pressed:not(:disabled) {
+  border-color: var(--eto-c-stroke-color-dark-0);
+  background-color: var(--eto-c-surface-color-primary-default-subtle);
+  color: var(--eto-c-text-color-primary-default);
+  box-shadow: var(--eto-effect-inner-shadow-2dp);
+}
+
+.eto-button--secondary:focus-visible,
+.eto-button--secondary.eto-button--focused:not(:disabled) {
+  border: var(--eto-stroke-width-sm) solid var(--eto-c-stroke-color-focus-default);
+  background-color: var(--eto-c-surface-color-light-0);
+  color: var(--eto-c-text-color-primary-default);
+  outline: none;
+}
+
+.eto-button--secondary:disabled,
+.eto-button--secondary.eto-button--disabled {
+  border-color: var(--eto-c-stroke-color-disabled-default);
+  background-color: var(--eto-c-surface-color-disabled-default);
+  color: var(--eto-c-text-color-disabled-default);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.eto-button:disabled.eto-button--loading {
+  border-color: var(--eto-c-stroke-color-primary-default);
+  background-color: var(--eto-c-surface-color-primary-default);
+  color: var(--eto-c-text-color-light-0);
+  box-shadow: var(--eto-effect-drop-shadow-2dp);
+  cursor: wait;
+}
+
+.eto-button--secondary:disabled.eto-button--loading {
+  border-color: var(--eto-c-stroke-color-dark-0);
+  background-color: var(--eto-c-surface-color-light-0);
+  color: var(--eto-c-text-color-primary-default);
+  box-shadow: var(--eto-effect-drop-shadow-2dp);
+  cursor: wait;
+}
+
+.eto-button--outline {
+  border-color: var(--eto-c-stroke-color-dark-0);
+  background-color: var(--eto-c-surface-color-light-0);
+  color: var(--eto-c-text-color-dark-1);
+  box-shadow: var(--eto-effect-drop-shadow-2dp);
+}
+
+.eto-button--outline:hover:not(:disabled),
+.eto-button--outline.eto-button--hover:not(:disabled) {
+  border-color: var(--eto-c-stroke-color-info-default-hover);
+  background-color: var(--eto-c-surface-color-info-default-subtle);
+  color: var(--eto-c-text-color-dark-1);
+}
+
+.eto-button--outline:active:not(:disabled),
+.eto-button--outline.eto-button--pressed:not(:disabled) {
+  border-color: var(--eto-c-stroke-color-info-default-hover);
+  background-color: var(--eto-c-surface-color-info-default-subtle-hover);
+  color: var(--eto-c-text-color-dark-1);
+  box-shadow: var(--eto-effect-inner-shadow-2dp);
+}
+
+.eto-button--outline:focus-visible,
+.eto-button--outline.eto-button--focused:not(:disabled) {
+  border: var(--eto-stroke-width-sm) solid var(--eto-c-stroke-color-focus-default);
+  background-color: var(--eto-c-surface-color-light-0);
+  color: var(--eto-c-text-color-dark-1);
+  outline: none;
+}
+
+.eto-button--outline:disabled,
+.eto-button--outline.eto-button--disabled {
+  border-color: var(--eto-c-stroke-color-disabled-default);
+  background-color: var(--eto-c-surface-color-disabled-default);
+  color: var(--eto-c-text-color-disabled-default);
+  box-shadow: none;
+}
+
+.eto-button--outline:disabled.eto-button--loading {
+  border-color: var(--eto-c-stroke-color-dark-0);
+  background-color: var(--eto-c-surface-color-light-0);
+  color: var(--eto-c-text-color-dark-1);
+  box-shadow: var(--eto-effect-drop-shadow-2dp);
+  cursor: wait;
+}
+
+.eto-button--success {
+  border-color: var(--eto-c-stroke-color-success-default);
+  background-color: var(--eto-c-surface-color-success-default);
+  color: var(--eto-c-text-color-light-0);
+  box-shadow: var(--eto-effect-drop-shadow-2dp);
+}
+
+.eto-button--success:hover:not(:disabled),
+.eto-button--success.eto-button--hover:not(:disabled),
+.eto-button--success:active:not(:disabled),
+.eto-button--success.eto-button--pressed:not(:disabled),
+.eto-button--success:focus-visible,
+.eto-button--success.eto-button--focused:not(:disabled) {
+  border-color: var(--eto-c-stroke-color-success-default-hover);
+  background-color: var(--eto-c-surface-color-success-default-hover);
+  color: var(--eto-c-text-color-light-0);
+}
+
+.eto-button--success:active:not(:disabled),
+.eto-button--success.eto-button--pressed:not(:disabled) {
+  box-shadow: var(--eto-effect-inner-shadow-2dp);
+}
+
+.eto-button--success:focus-visible,
+.eto-button--success.eto-button--focused:not(:disabled) {
+  border: var(--eto-stroke-width-sm) solid var(--eto-c-stroke-color-focus-default);
+  outline: none;
+}
+
+.eto-button--success:disabled,
+.eto-button--success.eto-button--disabled {
+  border-color: var(--eto-c-stroke-color-disabled-default);
+  background-color: var(--eto-c-surface-color-disabled-default);
+  color: var(--eto-c-text-color-disabled-default);
+  box-shadow: none;
+}
+
+.eto-button--success:disabled.eto-button--loading {
+  border-color: var(--eto-c-stroke-color-success-default);
+  background-color: var(--eto-c-surface-color-success-default);
+  color: var(--eto-c-text-color-light-0);
+  box-shadow: var(--eto-effect-drop-shadow-2dp);
+  cursor: wait;
+}
+
+.eto-button--error {
+  border-color: var(--eto-c-stroke-color-error-default);
+  background-color: var(--eto-c-surface-color-error-default-subtle);
+  color: var(--eto-c-text-color-error-default);
+  box-shadow: var(--eto-effect-drop-shadow-2dp);
+}
+
+.eto-button--error:hover:not(:disabled),
+.eto-button--error.eto-button--hover:not(:disabled),
+.eto-button--error:active:not(:disabled),
+.eto-button--error.eto-button--pressed:not(:disabled),
+.eto-button--error:focus-visible,
+.eto-button--error.eto-button--focused:not(:disabled) {
+  border-color: var(--eto-c-stroke-color-error-default-hover);
+  background-color: var(--eto-c-surface-color-error-default-subtle-hover);
+  color: var(--eto-c-text-color-error-default);
+}
+
+.eto-button--error:active:not(:disabled),
+.eto-button--error.eto-button--pressed:not(:disabled) {
+  box-shadow: var(--eto-effect-inner-shadow-2dp);
+}
+
+.eto-button--error:focus-visible,
+.eto-button--error.eto-button--focused:not(:disabled) {
+  border: var(--eto-stroke-width-sm) solid var(--eto-c-stroke-color-focus-default);
+  outline: none;
+}
+
+.eto-button--error:disabled,
+.eto-button--error.eto-button--disabled {
+  border-color: var(--eto-c-stroke-color-disabled-default);
+  background-color: var(--eto-c-surface-color-disabled-default);
+  color: var(--eto-c-text-color-disabled-default);
+  box-shadow: none;
+}
+
+.eto-button--error:disabled.eto-button--loading {
+  border-color: var(--eto-c-stroke-color-error-default);
+  background-color: var(--eto-c-surface-color-error-default-subtle);
+  color: var(--eto-c-text-color-error-default);
+  box-shadow: var(--eto-effect-drop-shadow-2dp);
+  cursor: wait;
+}
+
+.eto-button--warning {
+  border-color: var(--eto-c-stroke-color-warning-default);
+  background-color: var(--eto-c-surface-color-warning-default-subtle);
+  color: var(--eto-c-text-color-warning-default);
+  box-shadow: var(--eto-effect-drop-shadow-2dp);
+}
+
+.eto-button--warning:hover:not(:disabled),
+.eto-button--warning.eto-button--hover:not(:disabled),
+.eto-button--warning:active:not(:disabled),
+.eto-button--warning.eto-button--pressed:not(:disabled),
+.eto-button--warning:focus-visible,
+.eto-button--warning.eto-button--focused:not(:disabled) {
+  border-color: var(--eto-c-stroke-color-warning-default);
+  background-color: var(--eto-c-surface-color-warning-default-subtle-hover);
+  color: var(--eto-c-text-color-warning-default);
+}
+
+.eto-button--warning:active:not(:disabled),
+.eto-button--warning.eto-button--pressed:not(:disabled) {
+  box-shadow: var(--eto-effect-inner-shadow-2dp);
+}
+
+.eto-button--warning:focus-visible,
+.eto-button--warning.eto-button--focused:not(:disabled) {
+  border: var(--eto-stroke-width-sm) solid var(--eto-c-stroke-color-focus-default);
+  outline: none;
+}
+
+.eto-button--warning:disabled,
+.eto-button--warning.eto-button--disabled {
+  border-color: var(--eto-c-stroke-color-disabled-default);
+  background-color: var(--eto-c-surface-color-disabled-default);
+  color: var(--eto-c-text-color-disabled-default);
+  box-shadow: none;
+}
+
+.eto-button--warning:disabled.eto-button--loading {
+  border-color: var(--eto-c-stroke-color-warning-default);
+  background-color: var(--eto-c-surface-color-warning-default-subtle);
+  color: var(--eto-c-text-color-warning-default);
+  box-shadow: var(--eto-effect-drop-shadow-2dp);
+  cursor: wait;
+}
+
+.eto-button__spinner {
+  width: var(--eto-scale-140);
+  height: var(--eto-scale-140);
+  flex: 0 0 var(--eto-scale-140);
+  border: var(--eto-stroke-width-sm) solid currentColor;
+  border-right-color: transparent;
+  border-radius: var(--eto-stroke-radius-rounded);
+  animation: eto-button-spin 0.75s linear infinite;
+}
+
+@keyframes eto-button-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .eto-button__spinner {
+    animation-duration: 1.5s;
+  }
+}
