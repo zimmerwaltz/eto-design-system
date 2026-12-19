@@ -1,0 +1,42 @@
+.eto-icon {
+  --eto-icon-size: var(--eto-icon-size-md);
+  display: inline-block;
+  width: var(--eto-icon-size);
+  height: var(--eto-icon-size);
+  flex-shrink: 0;
+  overflow: visible;
+  color: inherit;
+  vertical-align: middle;
+}
+
+.eto-icon--xxs {
+  --eto-icon-size: var(--eto-icon-size-xxs);
+}
+
+.eto-icon--xs {
+  --eto-icon-size: var(--eto-icon-size-xs);
+}
+
+.eto-icon--sm {
+  --eto-icon-size: var(--eto-icon-size-sm);
+}
+
+.eto-icon--md {
+  --eto-icon-size: var(--eto-icon-size-md);
+}
+
+.eto-icon--lg {
+  --eto-icon-size: var(--eto-icon-size-lg);
+}
+
+.eto-icon--xl {
+  --eto-icon-size: var(--eto-icon-size-xl);
+}
+
+.eto-icon--xxl {
+  --eto-icon-size: var(--eto-icon-size-xxl);
+}
+
+.eto-icon--xxxl {
+  --eto-icon-size: var(--eto-icon-size-xxxl);
+}

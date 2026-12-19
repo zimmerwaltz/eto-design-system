@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { ComponentsPage } from "./pages/ComponentsPage";
 import { ColorPage } from "./pages/ColorPage";
 import { EffectsPage } from "./pages/EffectsPage";
+import { IconographyPage } from "./pages/IconographyPage";
 import { SpacingPage } from "./pages/SpacingPage";
 import { StrokePage } from "./pages/StrokePage";
 import { TypographyPage } from "./pages/TypographyPage";
@@ -11,6 +12,7 @@ const pageTitles = {
   components: "Components",
   effects: "Effects",
   "figma-variables": "Figma Variables",
+  iconography: "Iconography",
   spacing: "Spacing",
   stroke: "Stroke",
   typography: "Typography",
@@ -22,6 +24,7 @@ const foundationNavigationItems: [PageId, string][] = [
   ["figma-variables", pageTitles["figma-variables"]],
   ["typography", pageTitles.typography],
   ["color", pageTitles.color],
+  ["iconography", pageTitles.iconography],
   ["spacing", pageTitles.spacing],
   ["stroke", pageTitles.stroke],
   ["effects", pageTitles.effects],
@@ -172,14 +175,7 @@ export function App() {
                 {title}
               </a>
             );
-          }).flatMap((link, index) => index === 2
-            ? [
-                link,
-                <span className="side-nav__link side-nav__link--soon" key="iconography">
-                  Iconography <small>Soon</small>
-                </span>,
-              ]
-            : [link])}
+          })}
           <p className="side-nav__label">Components</p>
           <a
             className={`side-nav__link${activePage === "components" ? " side-nav__link--active" : ""}`}
@@ -201,6 +197,9 @@ export function App() {
         </div>
         <div className="page-panel" hidden={activePage !== "color"}>
           <ColorPage onToast={notify} />
+        </div>
+        <div className="page-panel" hidden={activePage !== "iconography"}>
+          <IconographyPage onToast={notify} />
         </div>
         <div className="page-panel" hidden={activePage !== "spacing"}>
           <SpacingPage onToast={notify} />

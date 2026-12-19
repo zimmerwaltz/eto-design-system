@@ -9,6 +9,7 @@
 @import "./elements/typography.css";
 @import "./components/button.css";
 @import "./components/text-field.css";
+@import "./components/icon.css";
 
 :root {
   --eto-radius-sm: 0.5rem;
@@ -2107,5 +2108,325 @@ input:focus-visible {
 
   .color-swatch__preview span:last-child {
     transition: none;
+  }
+}
+
+.iconography-library {
+  padding-top: var(--eto-spacing-640);
+}
+
+.iconography-toolbar {
+  display: grid;
+  gap: var(--eto-spacing-160);
+  margin-bottom: var(--eto-spacing-240);
+  padding: var(--eto-spacing-240);
+  border: 1px solid var(--eto-color-border);
+  border-radius: var(--eto-radius-md);
+  background: var(--eto-color-surface);
+}
+
+.iconography-controls {
+  display: grid;
+  align-items: end;
+  gap: var(--eto-spacing-160);
+  grid-template-columns: minmax(14rem, 1.5fr) repeat(2, minmax(9rem, 1fr)) minmax(10rem, 1fr);
+}
+
+.iconography-control,
+.iconography-style-control {
+  display: grid;
+  min-width: 0;
+  gap: var(--eto-spacing-80);
+  color: var(--eto-color-text-secondary);
+  font-size: var(--eto-font-body-xs-size);
+  font-weight: var(--eto-font-weight-medium);
+  line-height: var(--eto-font-body-xs-line-height);
+}
+
+.iconography-control input,
+.iconography-select {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: var(--eto-spacing-120);
+  border: 1px solid var(--eto-color-border);
+  border-radius: var(--eto-radius-sm);
+  background: var(--eto-color-surface);
+  color: var(--eto-color-text-primary);
+  font: inherit;
+}
+
+.iconography-select:focus-visible {
+  outline: 0.1875rem solid var(--eto-color-accent);
+  outline-offset: 0.1875rem;
+}
+
+.iconography-style-control .filter-tabs {
+  min-height: 2.75rem;
+  align-items: center;
+  padding: var(--eto-spacing-40);
+}
+
+.iconography-control__label {
+  display: block;
+}
+
+.iconography-toolbar__summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--eto-spacing-160);
+  color: var(--eto-color-text-secondary);
+  font-size: var(--eto-font-body-xs-size);
+}
+
+.iconography-toolbar__summary p {
+  margin: 0;
+}
+
+.iconography-reset,
+.iconography-copy {
+  min-height: 2.75rem;
+  padding: var(--eto-spacing-80) var(--eto-spacing-160);
+  border: 1px solid var(--eto-color-border);
+  border-radius: var(--eto-radius-sm);
+  background: var(--eto-color-surface);
+  color: var(--eto-color-text-primary);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: var(--eto-font-weight-medium);
+}
+
+.iconography-reset:disabled,
+.iconography-copy:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.iconography-grid {
+  display: grid;
+  gap: var(--eto-spacing-120);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10.25rem), 1fr));
+}
+
+.iconography-card {
+  display: grid;
+  min-width: 0;
+  align-content: start;
+  gap: var(--eto-spacing-80);
+  padding: var(--eto-spacing-160);
+  border: 1px solid var(--eto-color-border);
+  border-radius: var(--eto-radius-md);
+  background: var(--eto-color-surface);
+  color: var(--eto-color-text-primary);
+  cursor: pointer;
+  font: inherit;
+  text-align: left;
+}
+
+.iconography-card:hover,
+.iconography-card.is-selected {
+  border-color: var(--eto-color-accent);
+  background: var(--eto-color-accent-soft);
+}
+
+.iconography-card__preview {
+  display: grid;
+  min-height: 6rem;
+  place-items: center;
+  border-radius: var(--eto-radius-sm);
+  background: var(--eto-color-surface-subtle);
+  color: var(--eto-color-accent);
+}
+
+.iconography-card__name {
+  overflow-wrap: anywhere;
+  font-size: 0.875rem;
+  font-weight: var(--eto-font-weight-medium);
+}
+
+.iconography-card__category {
+  color: var(--eto-color-text-secondary);
+  font-size: 0.75rem;
+}
+
+.iconography-card__availability {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--eto-spacing-40) var(--eto-spacing-120);
+  color: var(--eto-color-text-secondary);
+  font-size: 0.6875rem;
+  line-height: 1rem;
+}
+
+.iconography-card__availability .is-unavailable {
+  color: var(--eto-color-text-subtle);
+}
+
+.iconography-unavailable {
+  display: grid;
+  min-height: 3rem;
+  align-content: center;
+  padding: var(--eto-spacing-80);
+  border: 1px dashed var(--eto-color-border);
+  border-radius: var(--eto-radius-sm);
+  color: var(--eto-color-text-secondary);
+  font-size: 0.6875rem;
+  line-height: 1rem;
+  text-align: center;
+}
+
+.iconography-details {
+  display: grid;
+  gap: var(--eto-spacing-240);
+  margin-bottom: var(--eto-spacing-240);
+  padding: var(--eto-spacing-240);
+  border: 1px solid var(--eto-color-border);
+  border-radius: var(--eto-radius-md);
+  background: var(--eto-color-surface);
+}
+
+.iconography-details__heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--eto-spacing-160);
+}
+
+.iconography-details__heading h3 {
+  margin-top: var(--eto-spacing-80);
+}
+
+.iconography-details__heading > div > p:last-child {
+  margin-top: var(--eto-spacing-40);
+  color: var(--eto-color-text-secondary);
+  font-size: 0.875rem;
+}
+
+.iconography-details__content {
+  display: grid;
+  align-items: start;
+  gap: var(--eto-spacing-240);
+  grid-template-columns: minmax(5rem, auto) minmax(0, 1fr);
+}
+
+.iconography-details__preview {
+  display: grid;
+  min-width: 5rem;
+  min-height: 5rem;
+  place-items: center;
+  color: var(--eto-color-accent);
+}
+
+.iconography-details__metadata {
+  display: grid;
+  gap: var(--eto-spacing-160);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+}
+
+.iconography-details__metadata > div {
+  min-width: 0;
+}
+
+.iconography-details__metadata dt {
+  color: var(--eto-color-text-secondary);
+  font-size: 0.75rem;
+  font-weight: var(--eto-font-weight-medium);
+}
+
+.iconography-details__metadata dd {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--eto-spacing-80);
+  margin: var(--eto-spacing-40) 0 0;
+  overflow-wrap: anywhere;
+  font-size: 0.875rem;
+}
+
+.iconography-details__metadata code {
+  font-size: 0.8125rem;
+}
+
+.iconography-details__example {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--eto-spacing-160);
+  grid-column: 1 / -1;
+  padding: var(--eto-spacing-160);
+  border-radius: var(--eto-radius-sm);
+  background: var(--eto-color-surface-subtle);
+}
+
+.iconography-details__example pre {
+  margin: var(--eto-spacing-80) 0 0;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.iconography-details__note {
+  margin-top: var(--eto-spacing-80);
+  color: var(--eto-color-text-secondary);
+  font-size: 0.75rem;
+}
+
+.iconography-empty {
+  padding: var(--eto-spacing-320);
+  border: 1px dashed var(--eto-color-border);
+  border-radius: var(--eto-radius-md);
+  color: var(--eto-color-text-secondary);
+  text-align: center;
+}
+
+@media (max-width: 65rem) {
+  .iconography-controls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .iconography-control--search {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 45rem) {
+  .iconography-controls {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .iconography-control--search {
+    grid-column: auto;
+  }
+
+  .iconography-toolbar__summary,
+  .iconography-details__heading,
+  .iconography-details__example {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .iconography-style-control,
+  .iconography-style-control .filter-tabs {
+    width: 100%;
+  }
+
+  .iconography-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .iconography-card {
+    padding: var(--eto-spacing-120);
+  }
+
+  .iconography-details__content {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .iconography-details__metadata {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .iconography-details__example {
+    grid-column: auto;
   }
 }

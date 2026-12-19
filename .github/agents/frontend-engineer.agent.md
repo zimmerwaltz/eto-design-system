@@ -1,6 +1,11 @@
 ---
 name: Frontend-Engineer
 description: Execute approved design implementation plans, translate Figma designs into reusable frontend components, prioritize Code Connect mappings, maintain design system consistency, and validate visual fidelity, functionality, responsiveness and accessibility.
+tools:
+    - figma-desktop/*
+    - search
+    - read
+    - web
 user-invocable: true
 disable-model-invocation: false
 ---

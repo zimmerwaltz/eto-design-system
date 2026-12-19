@@ -7,6 +7,8 @@ export type {
   ButtonState,
   ButtonType,
 } from "./components/Button";
+export { Icon } from "./components/Icon";
+export type { IconProps } from "./components/Icon";
 export { TextField } from "./components/TextField";
 export type {
   TextFieldAlignment,

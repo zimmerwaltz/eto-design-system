@@ -81,6 +81,7 @@ const spacingDefinitions = [
   ["240", 24, "Standard"],
   ["320", 32, "Standard"],
   ["360", 36, "Standard"],
+  ["400", 40, "Standard"],
   ["480", 48, "Standard"],
   ["560", 56, "Large"],
   ["640", 64, "Large"],

@@ -1,0 +1,6301 @@
+[
+  {
+    "name": "add",
+    "category": "actions",
+    "figmaComponentSetId": "8155:41894",
+    "figmaComponentSetName": "Actions/Add",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "ahead",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42553",
+    "figmaComponentSetName": "Actions/Ahead",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "arrow-group-ascending",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42638",
+    "figmaComponentSetName": "Actions/Arrow - Group - Ascending",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "arrow-group-default",
+    "category": "actions",
+    "figmaComponentSetId": "20705:6677",
+    "figmaComponentSetName": "Actions/Arrow - Group - Default",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "arrow-group-descending",
+    "category": "actions",
+    "figmaComponentSetId": "20705:6679",
+    "figmaComponentSetName": "Actions/Arrow - Group - Descending",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "arrow-group-selected",
+    "category": "actions",
+    "figmaComponentSetId": "20705:6678",
+    "figmaComponentSetName": "Actions/Arrow - Group - Selected",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "asterisk",
+    "category": "actions",
+    "figmaComponentSetId": "8155:41790",
+    "figmaComponentSetName": "Actions/Asterisk",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "attachment",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42011",
+    "figmaComponentSetName": "Actions/Attachment",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "bin",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42020",
+    "figmaComponentSetName": "Actions/Bin",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "bookmark",
+    "category": "actions",
+    "figmaComponentSetId": "8155:41642",
+    "figmaComponentSetName": "Actions/Bookmark",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "checked-box",
+    "category": "actions",
+    "figmaComponentSetId": "8155:41911",
+    "figmaComponentSetName": "Actions/Checked Box",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "checkmark",
+    "category": "actions",
+    "figmaComponentSetId": "8155:41850",
+    "figmaComponentSetName": "Actions/Checkmark",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "close",
+    "category": "actions",
+    "figmaComponentSetId": "8155:41841",
+    "figmaComponentSetName": "Actions/Close",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "cloud",
+    "category": "actions",
+    "figmaComponentSetId": "8155:41659",
+    "figmaComponentSetName": "Actions/Cloud",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "cloud-download",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42037",
+    "figmaComponentSetName": "Actions/Cloud Download",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "cloud-upload",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42054",
+    "figmaComponentSetName": "Actions/Cloud Upload",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "comment",
+    "category": "actions",
+    "figmaComponentSetId": "8155:41676",
+    "figmaComponentSetName": "Actions/Comment",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "create-request",
+    "category": "actions",
+    "figmaComponentSetId": "17857:2882",
+    "figmaComponentSetName": "Actions/Create Request",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "database",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42234",
+    "figmaComponentSetName": "Actions/Database",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "database-add",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42251",
+    "figmaComponentSetName": "Actions/Database - Add",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "database-banned",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42285",
+    "figmaComponentSetName": "Actions/Database - Banned",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "database-locked",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42302",
+    "figmaComponentSetName": "Actions/Database- Locked",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "database-minus",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42268",
+    "figmaComponentSetName": "Actions/Database - Minus",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "delete",
+    "category": "actions",
+    "figmaComponentSetId": "8155:41936",
+    "figmaComponentSetName": "Actions/Delete",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "divide",
+    "category": "actions",
+    "figmaComponentSetId": "8155:41859",
+    "figmaComponentSetName": "Actions/Divide",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "document-cross",
+    "category": "actions",
+    "figmaComponentSetId": "17857:3175",
+    "figmaComponentSetName": "Actions/Document Cross",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "download",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42502",
+    "figmaComponentSetName": "Actions/Download",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "drag-drop",
+    "category": "actions",
+    "figmaComponentSetId": "8155:41746",
+    "figmaComponentSetName": "Actions/Drag & Drop",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "edit",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42071",
+    "figmaComponentSetName": "Actions/Edit",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "edit-alt",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42088",
+    "figmaComponentSetName": "Actions/Edit - Alt",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "favorite",
+    "category": "actions",
+    "figmaComponentSetId": "8155:41693",
+    "figmaComponentSetName": "Actions/Favorite",
+    "sizes": [
+      8,
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "filter",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42621",
+    "figmaComponentSetName": "Actions/Filter",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "flag",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42353",
+    "figmaComponentSetName": "Actions/Flag",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "folder-add",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42416",
+    "figmaComponentSetName": "Actions/Folder - Add",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "folder-closed",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42370",
+    "figmaComponentSetName": "Actions/Folder - Closed",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "folder-flag",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42442",
+    "figmaComponentSetName": "Actions/Folder - Flag",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "folder-locked",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42455",
+    "figmaComponentSetName": "Actions/Folder - Locked",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "folder-open",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42399",
+    "figmaComponentSetName": "Actions/Folder - Open",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "folder-remove",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42429",
+    "figmaComponentSetName": "Actions/Folder - Remove",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "funnel",
+    "category": "actions",
+    "figmaComponentSetId": "8155:41773",
+    "figmaComponentSetName": "Actions/Funnel",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "hourglass",
+    "category": "actions",
+    "figmaComponentSetId": "18371:25345",
+    "figmaComponentSetName": "Actions/Hourglass",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "link",
+    "category": "actions",
+    "figmaComponentSetId": "8155:41970",
+    "figmaComponentSetName": "Actions/Link",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "lock-closed",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42319",
+    "figmaComponentSetName": "Actions/Lock - Closed",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "lock-open",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42336",
+    "figmaComponentSetName": "Actions/Lock - Open",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "logout",
+    "category": "actions",
+    "figmaComponentSetId": "17857:3120",
+    "figmaComponentSetName": "Actions/Logout",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "merge",
+    "category": "actions",
+    "figmaComponentSetId": "17857:3341",
+    "figmaComponentSetName": "Actions/Merge",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "minus",
+    "category": "actions",
+    "figmaComponentSetId": "8155:41832",
+    "figmaComponentSetName": "Actions/Minus",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "more-horizontal",
+    "category": "actions",
+    "figmaComponentSetId": "8155:41764",
+    "figmaComponentSetName": "Actions/More - Horizontal",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "more-vertical",
+    "category": "actions",
+    "figmaComponentSetId": "8155:41755",
+    "figmaComponentSetName": "Actions/More - Vertical",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "others",
+    "category": "actions",
+    "figmaComponentSetId": "17857:3813",
+    "figmaComponentSetName": "Actions/Others",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "plus",
+    "category": "actions",
+    "figmaComponentSetId": "8155:41823",
+    "figmaComponentSetName": "Actions/Plus",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "pre-queue",
+    "category": "actions",
+    "figmaComponentSetId": "17857:3762",
+    "figmaComponentSetName": "Actions/Pre Queue",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "print",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42118",
+    "figmaComponentSetName": "Actions/Print",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "priority",
+    "category": "actions",
+    "figmaComponentSetId": "17857:3605",
+    "figmaComponentSetName": "Actions/Priority",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "processing",
+    "category": "actions",
+    "figmaComponentSetId": "17857:2707",
+    "figmaComponentSetName": "Actions/Processing",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "queue",
+    "category": "actions",
+    "figmaComponentSetId": "17857:3733",
+    "figmaComponentSetName": "Actions/Queue",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "re-calculate",
+    "category": "actions",
+    "figmaComponentSetId": "17857:3771",
+    "figmaComponentSetName": "Actions/Re-calculate",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "reassign",
+    "category": "actions",
+    "figmaComponentSetId": "17857:2691",
+    "figmaComponentSetName": "Actions/Reassign",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "redo",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42604",
+    "figmaComponentSetName": "Actions/Redo",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "refresh",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42587",
+    "figmaComponentSetName": "Actions/Refresh",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "remove",
+    "category": "actions",
+    "figmaComponentSetId": "8155:41877",
+    "figmaComponentSetName": "Actions/Remove",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "remove-alt",
+    "category": "actions",
+    "figmaComponentSetId": "8155:41953",
+    "figmaComponentSetName": "Actions/Remove-Alt",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "reorder",
+    "category": "actions",
+    "figmaComponentSetId": "17857:3716",
+    "figmaComponentSetName": "Actions/Reorder",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "reply",
+    "category": "actions",
+    "figmaComponentSetId": "17857:3029",
+    "figmaComponentSetName": "Actions/Reply",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "reset-clock",
+    "category": "actions",
+    "figmaComponentSetId": "17857:3300",
+    "figmaComponentSetName": "Actions/Reset Clock",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "return",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42536",
+    "figmaComponentSetName": "Actions/Return",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "return-to-start",
+    "category": "actions",
+    "figmaComponentSetId": "17857:3530",
+    "figmaComponentSetName": "Actions/Return To Start",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "reverse",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42570",
+    "figmaComponentSetName": "Actions/Reverse",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "revision",
+    "category": "actions",
+    "figmaComponentSetId": "17857:3513",
+    "figmaComponentSetName": "Actions/Revision",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "save",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42101",
+    "figmaComponentSetName": "Actions/Save",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "search",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42163",
+    "figmaComponentSetName": "Actions/Search",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "send",
+    "category": "actions",
+    "figmaComponentSetId": "17857:2772",
+    "figmaComponentSetName": "Actions/Send",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "share",
+    "category": "actions",
+    "figmaComponentSetId": "8155:41712",
+    "figmaComponentSetName": "Actions/Share",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "share-alt",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42189",
+    "figmaComponentSetName": "Actions/Share - Alt",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "sort-ascending",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42468",
+    "figmaComponentSetName": "Actions/Sort Ascending",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "sort-descending",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42485",
+    "figmaComponentSetName": "Actions/Sort Descending",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "split",
+    "category": "actions",
+    "figmaComponentSetId": "19014:46217",
+    "figmaComponentSetName": "Actions/Split",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "star",
+    "category": "actions",
+    "figmaComponentSetId": "17857:3389",
+    "figmaComponentSetName": "Actions/Star",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "stopwatch",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42172",
+    "figmaComponentSetName": "Actions/Stopwatch",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "thumbs-down",
+    "category": "actions",
+    "figmaComponentSetId": "8155:48174",
+    "figmaComponentSetName": "Actions/Thumbs Down",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "thumbs-up",
+    "category": "actions",
+    "figmaComponentSetId": "8155:48211",
+    "figmaComponentSetName": "Actions/Thumbs Up",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "toggle-off",
+    "category": "actions",
+    "figmaComponentSetId": "17840:20395",
+    "figmaComponentSetName": "Actions/Toggle - Off",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "toggle-on",
+    "category": "actions",
+    "figmaComponentSetId": "20554:6925",
+    "figmaComponentSetName": "Actions/Toggle - On",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "un-share",
+    "category": "actions",
+    "figmaComponentSetId": "8155:41729",
+    "figmaComponentSetName": "Actions/Un-share",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "unarchive",
+    "category": "actions",
+    "figmaComponentSetId": "17857:3283",
+    "figmaComponentSetName": "Actions/Unarchive",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "undo",
+    "category": "actions",
+    "figmaComponentSetId": "8819:37348",
+    "figmaComponentSetName": "Actions/Undo",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "undo-delete-arrow",
+    "category": "actions",
+    "figmaComponentSetId": "19071:244",
+    "figmaComponentSetName": "Actions/Undo Delete Arrow",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "undo-delete-slash",
+    "category": "actions",
+    "figmaComponentSetId": "17857:3241",
+    "figmaComponentSetName": "Actions/Undo Delete Slash",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "upload",
+    "category": "actions",
+    "figmaComponentSetId": "8155:42519",
+    "figmaComponentSetName": "Actions/Upload",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "award",
+    "category": "commerce",
+    "figmaComponentSetId": "8155:48333",
+    "figmaComponentSetName": "Commerce/Award",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "barcode",
+    "category": "commerce",
+    "figmaComponentSetId": "8155:48316",
+    "figmaComponentSetName": "Commerce/Barcode",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "building",
+    "category": "commerce",
+    "figmaComponentSetId": "8155:48350",
+    "figmaComponentSetName": "Commerce/Building",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "canadian-dollar",
+    "category": "commerce",
+    "figmaComponentSetId": "8155:48428",
+    "figmaComponentSetName": "Commerce/Canadian Dollar",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "cart",
+    "category": "commerce",
+    "figmaComponentSetId": "8155:48073",
+    "figmaComponentSetName": "Commerce/Cart",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "cart-add",
+    "category": "commerce",
+    "figmaComponentSetId": "8155:48090",
+    "figmaComponentSetName": "Commerce/Cart - Add",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "cart-remove",
+    "category": "commerce",
+    "figmaComponentSetId": "8155:48123",
+    "figmaComponentSetName": "Commerce/Cart - Remove",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "celebration",
+    "category": "commerce",
+    "figmaComponentSetId": "8155:48367",
+    "figmaComponentSetName": "Commerce/Celebration",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "credit-card",
+    "category": "commerce",
+    "figmaComponentSetId": "8155:48140",
+    "figmaComponentSetName": "Commerce/Credit Card",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "customer-approved",
+    "category": "commerce",
+    "figmaComponentSetId": "8155:48299",
+    "figmaComponentSetName": "Commerce/Customer Approved",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "dollar",
+    "category": "commerce",
+    "figmaComponentSetId": "8155:48419",
+    "figmaComponentSetName": "Commerce/Dollar",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "euro",
+    "category": "commerce",
+    "figmaComponentSetId": "8155:48410",
+    "figmaComponentSetName": "Commerce/Euro",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "fee-waiver",
+    "category": "commerce",
+    "figmaComponentSetId": "17857:3192",
+    "figmaComponentSetName": "Commerce/Fee Waiver",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "gift",
+    "category": "commerce",
+    "figmaComponentSetId": "8155:48282",
+    "figmaComponentSetName": "Commerce/Gift",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "money",
+    "category": "commerce",
+    "figmaComponentSetId": "17857:2739",
+    "figmaComponentSetName": "Commerce/Money",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "order",
+    "category": "commerce",
+    "figmaComponentSetId": "17857:3657",
+    "figmaComponentSetName": "Commerce/Order",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "pound",
+    "category": "commerce",
+    "figmaComponentSetId": "8155:48401",
+    "figmaComponentSetName": "Commerce/Pound",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "promotions",
+    "category": "commerce",
+    "figmaComponentSetId": "8155:48265",
+    "figmaComponentSetName": "Commerce/Promotions",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "qr-code",
+    "category": "commerce",
+    "figmaComponentSetId": "8155:48384",
+    "figmaComponentSetName": "Commerce/QR Code",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "quote-accepted",
+    "category": "commerce",
+    "figmaComponentSetId": "17857:2792",
+    "figmaComponentSetName": "Commerce/Quote Accepted",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "rating-filled",
+    "category": "commerce",
+    "figmaComponentSetId": "8155:48470",
+    "figmaComponentSetName": "Commerce/Rating Filled",
+    "sizes": [
+      8,
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "rating-half",
+    "category": "commerce",
+    "figmaComponentSetId": "20646:53521",
+    "figmaComponentSetName": "Commerce/Rating Half",
+    "sizes": [
+      8,
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "rating-unfilled",
+    "category": "commerce",
+    "figmaComponentSetId": "20646:53522",
+    "figmaComponentSetName": "Commerce/Rating Unfilled",
+    "sizes": [
+      8,
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "regulatory",
+    "category": "commerce",
+    "figmaComponentSetId": "8155:48453",
+    "figmaComponentSetName": "Commerce/Regulatory",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "replacement",
+    "category": "commerce",
+    "figmaComponentSetId": "17857:3162",
+    "figmaComponentSetName": "Commerce/Replacement",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "shipping",
+    "category": "commerce",
+    "figmaComponentSetId": "8155:48157",
+    "figmaComponentSetName": "Commerce/Shipping",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "tag",
+    "category": "commerce",
+    "figmaComponentSetId": "8155:48248",
+    "figmaComponentSetName": "Commerce/Tag",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "weight-scale",
+    "category": "commerce",
+    "figmaComponentSetId": "19046:40447",
+    "figmaComponentSetName": "Commerce/Weight Scale",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "analyze",
+    "category": "data",
+    "figmaComponentSetId": "8155:49541",
+    "figmaComponentSetName": "Data/Analyze",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "data",
+    "category": "data",
+    "figmaComponentSetId": "8155:49558",
+    "figmaComponentSetName": "Data/Data",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "pie-chart",
+    "category": "data",
+    "figmaComponentSetId": "8155:49607",
+    "figmaComponentSetName": "Data/Pie Chart",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "table",
+    "category": "data",
+    "figmaComponentSetId": "8155:49624",
+    "figmaComponentSetName": "Data/Table",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "trend-down",
+    "category": "data",
+    "figmaComponentSetId": "17857:3214",
+    "figmaComponentSetName": "Data/Trend-Down",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "trend-up",
+    "category": "data",
+    "figmaComponentSetId": "17857:3205",
+    "figmaComponentSetName": "Data/Trend-Up",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "bluetooth",
+    "category": "devices-connectivity",
+    "figmaComponentSetId": "8155:48746",
+    "figmaComponentSetName": "Devices & Connectivity/Bluetooth",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "direction",
+    "category": "devices-connectivity",
+    "figmaComponentSetId": "8155:48802",
+    "figmaComponentSetName": "Devices & Connectivity/Direction",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "global",
+    "category": "devices-connectivity",
+    "figmaComponentSetId": "8155:48737",
+    "figmaComponentSetName": "Devices & Connectivity/Global",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "headset",
+    "category": "devices-connectivity",
+    "figmaComponentSetId": "8155:48836",
+    "figmaComponentSetName": "Devices & Connectivity/Headset",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "i-phone",
+    "category": "devices-connectivity",
+    "figmaComponentSetId": "8155:48887",
+    "figmaComponentSetName": "Devices & Connectivity/iPhone",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "location",
+    "category": "devices-connectivity",
+    "figmaComponentSetId": "8155:48785",
+    "figmaComponentSetName": "Devices & Connectivity/Location",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "microphone",
+    "category": "devices-connectivity",
+    "figmaComponentSetId": "17857:3354",
+    "figmaComponentSetName": "Devices & Connectivity/Microphone",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "monitor",
+    "category": "devices-connectivity",
+    "figmaComponentSetId": "8155:48853",
+    "figmaComponentSetName": "Devices & Connectivity/Monitor",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "phone",
+    "category": "devices-connectivity",
+    "figmaComponentSetId": "8155:48870",
+    "figmaComponentSetName": "Devices & Connectivity/Phone",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "phone-volume",
+    "category": "devices-connectivity",
+    "figmaComponentSetId": "8155:48904",
+    "figmaComponentSetName": "Devices & Connectivity/Phone - Volume",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "signal",
+    "category": "devices-connectivity",
+    "figmaComponentSetId": "8155:48819",
+    "figmaComponentSetName": "Devices & Connectivity/Signal",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "wi-fi",
+    "category": "devices-connectivity",
+    "figmaComponentSetId": "8155:48767",
+    "figmaComponentSetName": "Devices & Connectivity/WiFi",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "wireless",
+    "category": "devices-connectivity",
+    "figmaComponentSetId": "8155:48776",
+    "figmaComponentSetName": "Devices & Connectivity/Wireless",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "arrow-down",
+    "category": "directions",
+    "figmaComponentSetId": "8155:48921",
+    "figmaComponentSetName": "Directions/Arrow - Down",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "arrow-left",
+    "category": "directions",
+    "figmaComponentSetId": "8155:48938",
+    "figmaComponentSetName": "Directions/Arrow - Left",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "arrow-right",
+    "category": "directions",
+    "figmaComponentSetId": "8155:48955",
+    "figmaComponentSetName": "Directions/Arrow - Right",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "arrow-short-down",
+    "category": "directions",
+    "figmaComponentSetId": "20597:54322",
+    "figmaComponentSetName": "Directions/Arrow Short - Down",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      40
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "arrow-short-left",
+    "category": "directions",
+    "figmaComponentSetId": "17865:41484",
+    "figmaComponentSetName": "Directions/Arrow Short - Left",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      40
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "arrow-short-right",
+    "category": "directions",
+    "figmaComponentSetId": "20597:54321",
+    "figmaComponentSetName": "Directions/Arrow Short - Right",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      40
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "arrow-short-up",
+    "category": "directions",
+    "figmaComponentSetId": "20597:54312",
+    "figmaComponentSetName": "Directions/Arrow Short - Up",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      40
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "arrow-up",
+    "category": "directions",
+    "figmaComponentSetId": "8155:48972",
+    "figmaComponentSetName": "Directions/Arrow - Up",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "caret-down",
+    "category": "directions",
+    "figmaComponentSetId": "8155:48989",
+    "figmaComponentSetName": "Directions/Caret - Down",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "caret-left",
+    "category": "directions",
+    "figmaComponentSetId": "20597:54328",
+    "figmaComponentSetName": "Directions/Caret - Left",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "caret-right",
+    "category": "directions",
+    "figmaComponentSetId": "20597:54326",
+    "figmaComponentSetName": "Directions/Caret - Right",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "caret-up",
+    "category": "directions",
+    "figmaComponentSetId": "20597:54327",
+    "figmaComponentSetName": "Directions/Caret - Up",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "chevron-down",
+    "category": "directions",
+    "figmaComponentSetId": "8155:49022",
+    "figmaComponentSetName": "Directions/Chevron - Down",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "chevron-left",
+    "category": "directions",
+    "figmaComponentSetId": "20597:54325",
+    "figmaComponentSetName": "Directions/Chevron - Left",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "chevron-right",
+    "category": "directions",
+    "figmaComponentSetId": "20597:54323",
+    "figmaComponentSetName": "Directions/Chevron - Right",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "chevron-up",
+    "category": "directions",
+    "figmaComponentSetId": "20597:54324",
+    "figmaComponentSetName": "Directions/Chevron - Up",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "collapse-panel",
+    "category": "directions",
+    "figmaComponentSetId": "20680:1036",
+    "figmaComponentSetName": "Directions/Collapse Panel",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "expand-panel",
+    "category": "directions",
+    "figmaComponentSetId": "20680:1057",
+    "figmaComponentSetName": "Directions/Expand Panel",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "hand-down",
+    "category": "directions",
+    "figmaComponentSetId": "8155:49055",
+    "figmaComponentSetName": "Directions/Hand - Down",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "hand-left",
+    "category": "directions",
+    "figmaComponentSetId": "8155:49072",
+    "figmaComponentSetName": "Directions/Hand - Left",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "hand-right",
+    "category": "directions",
+    "figmaComponentSetId": "8155:49089",
+    "figmaComponentSetName": "Directions/Hand - Right",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "hand-up",
+    "category": "directions",
+    "figmaComponentSetId": "8155:49106",
+    "figmaComponentSetName": "Directions/Hand - Up",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "region",
+    "category": "directions",
+    "figmaComponentSetId": "17857:2936",
+    "figmaComponentSetName": "Directions/Region",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "7zip",
+    "category": "documents",
+    "figmaComponentSetId": "8155:50756",
+    "figmaComponentSetName": "Documents/7zip",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "all-requests",
+    "category": "documents",
+    "figmaComponentSetId": "17857:3038",
+    "figmaComponentSetName": "Documents/All Requests",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "aso",
+    "category": "documents",
+    "figmaComponentSetId": "8155:50773",
+    "figmaComponentSetName": "Documents/ASO",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "cabinet",
+    "category": "documents",
+    "figmaComponentSetId": "19609:18138",
+    "figmaComponentSetName": "Documents/Cabinet",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "cat",
+    "category": "documents",
+    "figmaComponentSetId": "8155:50790",
+    "figmaComponentSetName": "Documents/CAT",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "cn",
+    "category": "documents",
+    "figmaComponentSetId": "8155:50807",
+    "figmaComponentSetName": "Documents/CN",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "coa",
+    "category": "documents",
+    "figmaComponentSetId": "8155:50824",
+    "figmaComponentSetName": "Documents/COA",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "coc",
+    "category": "documents",
+    "figmaComponentSetId": "8155:50841",
+    "figmaComponentSetName": "Documents/COC",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "cog",
+    "category": "documents",
+    "figmaComponentSetId": "8155:50858",
+    "figmaComponentSetName": "Documents/COG",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "coi",
+    "category": "documents",
+    "figmaComponentSetId": "8155:50875",
+    "figmaComponentSetName": "Documents/COI",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "coo",
+    "category": "documents",
+    "figmaComponentSetId": "8155:50892",
+    "figmaComponentSetName": "Documents/COO",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "cop",
+    "category": "documents",
+    "figmaComponentSetId": "8155:50909",
+    "figmaComponentSetName": "Documents/COP",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "coq",
+    "category": "documents",
+    "figmaComponentSetId": "8155:50926",
+    "figmaComponentSetName": "Documents/COQ",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "cos",
+    "category": "documents",
+    "figmaComponentSetId": "8155:50943",
+    "figmaComponentSetName": "Documents/COS",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "cov",
+    "category": "documents",
+    "figmaComponentSetId": "8155:50960",
+    "figmaComponentSetName": "Documents/COV",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "css",
+    "category": "documents",
+    "figmaComponentSetId": "8155:50977",
+    "figmaComponentSetName": "Documents/CSS",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "csv",
+    "category": "documents",
+    "figmaComponentSetId": "8155:50994",
+    "figmaComponentSetName": "Documents/CSV",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "doc",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51011",
+    "figmaComponentSetName": "Documents/DOC",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "eps",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51028",
+    "figmaComponentSetName": "Documents/EPS",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "exe",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51045",
+    "figmaComponentSetName": "Documents/EXE",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "fas",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51062",
+    "figmaComponentSetName": "Documents/FAS",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "gb",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51079",
+    "figmaComponentSetName": "Documents/GB",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "gif",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51096",
+    "figmaComponentSetName": "Documents/GIF",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "gz",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51113",
+    "figmaComponentSetName": "Documents/GZ",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "ics",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51130",
+    "figmaComponentSetName": "Documents/ICS",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "img",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51147",
+    "figmaComponentSetName": "Documents/IMG",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "jpg",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51164",
+    "figmaComponentSetName": "Documents/JPG",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "loc",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51181",
+    "figmaComponentSetName": "Documents/LOC",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "m4-v",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51238",
+    "figmaComponentSetName": "Documents/M4V",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "mp3",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51255",
+    "figmaComponentSetName": "Documents/MP3",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "mp4",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51272",
+    "figmaComponentSetName": "Documents/MP4",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "my-requests",
+    "category": "documents",
+    "figmaComponentSetId": "17857:3091",
+    "figmaComponentSetName": "Documents/My Requests",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "pdf-format",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51289",
+    "figmaComponentSetName": "Documents/PDF Format",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "png",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51306",
+    "figmaComponentSetName": "Documents/PNG",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "pps",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51323",
+    "figmaComponentSetName": "Documents/PPS",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "ppt",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51340",
+    "figmaComponentSetName": "Documents/PPT",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "psd",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51357",
+    "figmaComponentSetName": "Documents/PSD",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "rar",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51374",
+    "figmaComponentSetName": "Documents/RAR",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "request-approval",
+    "category": "documents",
+    "figmaComponentSetId": "17857:3425",
+    "figmaComponentSetName": "Documents/Request Approval",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "sds",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51578",
+    "figmaComponentSetName": "Documents/SDS",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "swf",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51391",
+    "figmaComponentSetName": "Documents/SWF",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "tar",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51408",
+    "figmaComponentSetName": "Documents/TAR",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "tgz",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51425",
+    "figmaComponentSetName": "Documents/TGZ",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "tif",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51442",
+    "figmaComponentSetName": "Documents/TIF",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "tse-bse",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51459",
+    "figmaComponentSetName": "Documents/TSE - BSE",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "txt",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51476",
+    "figmaComponentSetName": "Documents/TXT",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "user-settings",
+    "category": "documents",
+    "figmaComponentSetId": "18779:29995",
+    "figmaComponentSetName": "Documents/User Settings",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "vcf",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51493",
+    "figmaComponentSetName": "Documents/VCF",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "wmf",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51510",
+    "figmaComponentSetName": "Documents/WMF",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "xls",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51527",
+    "figmaComponentSetName": "Documents/XLS",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "xml",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51544",
+    "figmaComponentSetName": "Documents/XML",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "zip-format",
+    "category": "documents",
+    "figmaComponentSetId": "8155:51561",
+    "figmaComponentSetName": "Documents/ZIP Format",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "order-history",
+    "category": "eto",
+    "figmaComponentSetId": "12877:3339",
+    "figmaComponentSetName": "ETO/Order History",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "quotes",
+    "category": "eto",
+    "figmaComponentSetId": "12877:3362",
+    "figmaComponentSetName": "ETO/Quotes",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "rga",
+    "category": "eto",
+    "figmaComponentSetId": "12881:3383",
+    "figmaComponentSetName": "ETO/RGA",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "account-comments",
+    "category": "features",
+    "figmaComponentSetId": "8155:47914",
+    "figmaComponentSetName": "Features/Account Comments",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "add-event",
+    "category": "features",
+    "figmaComponentSetId": "17857:3450",
+    "figmaComponentSetName": "Features/Add Event",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "address-book",
+    "category": "features",
+    "figmaComponentSetId": "8155:47982",
+    "figmaComponentSetName": "Features/Address Book",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "audit-history",
+    "category": "features",
+    "figmaComponentSetId": "18396:100534",
+    "figmaComponentSetName": "Features/Audit History",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "briefcase",
+    "category": "features",
+    "figmaComponentSetId": "8155:47829",
+    "figmaComponentSetName": "Features/Briefcase",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "calculator",
+    "category": "features",
+    "figmaComponentSetId": "8155:47846",
+    "figmaComponentSetName": "Features/Calculator",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "calendar",
+    "category": "features",
+    "figmaComponentSetId": "8155:47863",
+    "figmaComponentSetName": "Features/Calendar",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "camera",
+    "category": "features",
+    "figmaComponentSetId": "8155:47804",
+    "figmaComponentSetName": "Features/Camera",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "catalog",
+    "category": "features",
+    "figmaComponentSetId": "8155:48056",
+    "figmaComponentSetName": "Features/Catalog",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "chat",
+    "category": "features",
+    "figmaComponentSetId": "8155:47711",
+    "figmaComponentSetName": "Features/Chat",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "chatbot",
+    "category": "features",
+    "figmaComponentSetId": "17857:3574",
+    "figmaComponentSetName": "Features/Chatbot",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "chatbot-support",
+    "category": "features",
+    "figmaComponentSetId": "18368:25246",
+    "figmaComponentSetName": "Features/Chatbot Support",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "clock",
+    "category": "features",
+    "figmaComponentSetId": "8155:47728",
+    "figmaComponentSetName": "Features/Clock",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "compass",
+    "category": "features",
+    "figmaComponentSetId": "8155:47745",
+    "figmaComponentSetName": "Features/Compass",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "email",
+    "category": "features",
+    "figmaComponentSetId": "8155:47524",
+    "figmaComponentSetName": "Features/Email",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "email-add",
+    "category": "features",
+    "figmaComponentSetId": "8155:47592",
+    "figmaComponentSetName": "Features/Email - Add",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "email-asterisk",
+    "category": "features",
+    "figmaComponentSetId": "8155:47609",
+    "figmaComponentSetName": "Features/Email - Asterisk",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "email-enter",
+    "category": "features",
+    "figmaComponentSetId": "8155:47660",
+    "figmaComponentSetName": "Features/Email - Enter",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "email-exit",
+    "category": "features",
+    "figmaComponentSetId": "8155:47677",
+    "figmaComponentSetName": "Features/Email - Exit",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "email-flag",
+    "category": "features",
+    "figmaComponentSetId": "8155:47626",
+    "figmaComponentSetName": "Features/Email - Flag",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "email-locked",
+    "category": "features",
+    "figmaComponentSetId": "8155:47643",
+    "figmaComponentSetName": "Features/Email - Locked",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "email-open",
+    "category": "features",
+    "figmaComponentSetId": "8155:47541",
+    "figmaComponentSetName": "Features/Email - Open",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "email-prohibited",
+    "category": "features",
+    "figmaComponentSetId": "8155:47558",
+    "figmaComponentSetName": "Features/Email - Prohibited",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "email-remove",
+    "category": "features",
+    "figmaComponentSetId": "8155:47575",
+    "figmaComponentSetName": "Features/Email - Remove",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "gene-ai",
+    "category": "features",
+    "figmaComponentSetId": "17857:3666",
+    "figmaComponentSetName": "Features/Gene AI",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "inbox",
+    "category": "features",
+    "figmaComponentSetId": "8155:47931",
+    "figmaComponentSetName": "Features/Inbox",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "key",
+    "category": "features",
+    "figmaComponentSetId": "8155:47762",
+    "figmaComponentSetName": "Features/Key",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "log-book",
+    "category": "features",
+    "figmaComponentSetId": "8155:47965",
+    "figmaComponentSetName": "Features/Log Book",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "log-history",
+    "category": "features",
+    "figmaComponentSetId": "17857:2961",
+    "figmaComponentSetName": "Features/Log History",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "mental-wellbeing",
+    "category": "features",
+    "figmaComponentSetId": "17857:3232",
+    "figmaComponentSetName": "Features/Mental Wellbeing",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "note",
+    "category": "features",
+    "figmaComponentSetId": "8155:47897",
+    "figmaComponentSetName": "Features/Note",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "resources",
+    "category": "features",
+    "figmaComponentSetId": "8155:47948",
+    "figmaComponentSetName": "Features/Resources",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "tech-support",
+    "category": "features",
+    "figmaComponentSetId": "8155:47694",
+    "figmaComponentSetName": "Features/Tech Support",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "technical-documentation",
+    "category": "features",
+    "figmaComponentSetId": "8155:48039",
+    "figmaComponentSetName": "Features/Technical Documentation",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "today-calendar",
+    "category": "features",
+    "figmaComponentSetId": "17857:3476",
+    "figmaComponentSetName": "Features/Today Calendar",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "translate",
+    "category": "features",
+    "figmaComponentSetId": "17857:3223",
+    "figmaComponentSetName": "Features/translate",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "video",
+    "category": "features",
+    "figmaComponentSetId": "8155:47787",
+    "figmaComponentSetName": "Features/Video",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "clipboard",
+    "category": "file",
+    "figmaComponentSetId": "8155:47880",
+    "figmaComponentSetName": "File/Clipboard",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "clipboard-edit",
+    "category": "file",
+    "figmaComponentSetId": "17857:2974",
+    "figmaComponentSetName": "File/Clipboard Edit",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "clipboard-history",
+    "category": "file",
+    "figmaComponentSetId": "17857:3011",
+    "figmaComponentSetName": "File/Clipboard History",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "code",
+    "category": "file",
+    "figmaComponentSetId": "8155:49254",
+    "figmaComponentSetName": "File/Code",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "document",
+    "category": "file",
+    "figmaComponentSetId": "8155:49123",
+    "figmaComponentSetName": "File/Document",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "excel",
+    "category": "file",
+    "figmaComponentSetId": "8155:49191",
+    "figmaComponentSetName": "File/Excel",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "files",
+    "category": "file",
+    "figmaComponentSetId": "8155:49157",
+    "figmaComponentSetName": "File/Files",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "film-reel",
+    "category": "file",
+    "figmaComponentSetId": "8155:49363",
+    "figmaComponentSetName": "File/Film Reel",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "pdf",
+    "category": "file",
+    "figmaComponentSetId": "8155:49174",
+    "figmaComponentSetName": "File/Pdf",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "picture",
+    "category": "file",
+    "figmaComponentSetId": "8155:49271",
+    "figmaComponentSetName": "File/Picture",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "powerpoint",
+    "category": "file",
+    "figmaComponentSetId": "8155:49208",
+    "figmaComponentSetName": "File/Powerpoint",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "process-file",
+    "category": "file",
+    "figmaComponentSetId": "17857:2858",
+    "figmaComponentSetName": "File/Process File",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "receive-documents",
+    "category": "file",
+    "figmaComponentSetId": "17857:2822",
+    "figmaComponentSetName": "File/Receive Documents",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "sound",
+    "category": "file",
+    "figmaComponentSetId": "8155:49288",
+    "figmaComponentSetName": "File/Sound",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "text",
+    "category": "file",
+    "figmaComponentSetId": "8155:49140",
+    "figmaComponentSetName": "File/Text",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "upload-documents",
+    "category": "file",
+    "figmaComponentSetId": "17857:2813",
+    "figmaComponentSetName": "File/Upload Documents",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "video-format",
+    "category": "file",
+    "figmaComponentSetId": "8155:49329",
+    "figmaComponentSetName": "File/Video Format",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "word",
+    "category": "file",
+    "figmaComponentSetId": "8155:49225",
+    "figmaComponentSetName": "File/Word",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "zip",
+    "category": "file",
+    "figmaComponentSetId": "8155:49346",
+    "figmaComponentSetName": "File/Zip",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "awake",
+    "category": "instrument-source",
+    "figmaComponentSetId": "8155:49641",
+    "figmaComponentSetName": "Instrument Source/Awake",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "cold",
+    "category": "instrument-source",
+    "figmaComponentSetId": "8155:49658",
+    "figmaComponentSetName": "Instrument Source/Cold",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "electricity",
+    "category": "instrument-source",
+    "figmaComponentSetId": "8155:49675",
+    "figmaComponentSetName": "Instrument Source/Electricity",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "green",
+    "category": "instrument-source",
+    "figmaComponentSetId": "8155:49692",
+    "figmaComponentSetName": "Instrument Source/Green",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "hot",
+    "category": "instrument-source",
+    "figmaComponentSetId": "8155:49709",
+    "figmaComponentSetName": "Instrument Source/Hot",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "light-bulb",
+    "category": "instrument-source",
+    "figmaComponentSetId": "8155:49738",
+    "figmaComponentSetName": "Instrument Source/Light Bulb",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "power",
+    "category": "instrument-source",
+    "figmaComponentSetId": "8155:49755",
+    "figmaComponentSetName": "Instrument Source/Power",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "recycle",
+    "category": "instrument-source",
+    "figmaComponentSetId": "8155:49772",
+    "figmaComponentSetName": "Instrument Source/Recycle",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "sleep",
+    "category": "instrument-source",
+    "figmaComponentSetId": "8155:49813",
+    "figmaComponentSetName": "Instrument Source/Sleep",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "temperature",
+    "category": "instrument-source",
+    "figmaComponentSetId": "19030:3660",
+    "figmaComponentSetName": "Instrument Source/Temperature",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "eject",
+    "category": "media",
+    "figmaComponentSetId": "8155:50450",
+    "figmaComponentSetName": "Media/Eject",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "fast-backward",
+    "category": "media",
+    "figmaComponentSetId": "8155:50280",
+    "figmaComponentSetName": "Media/Fast Backward",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "fast-forward",
+    "category": "media",
+    "figmaComponentSetId": "8155:50297",
+    "figmaComponentSetName": "Media/Fast Forward",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "film",
+    "category": "media",
+    "figmaComponentSetId": "8155:50399",
+    "figmaComponentSetName": "Media/Film",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "first-page",
+    "category": "media",
+    "figmaComponentSetId": "8155:50212",
+    "figmaComponentSetName": "Media/First Page",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "forward",
+    "category": "media",
+    "figmaComponentSetId": "8155:50263",
+    "figmaComponentSetName": "Media/Forward",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "image",
+    "category": "media",
+    "figmaComponentSetId": "8155:50433",
+    "figmaComponentSetName": "Media/Image",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "last-page",
+    "category": "media",
+    "figmaComponentSetId": "8155:50229",
+    "figmaComponentSetName": "Media/Last Page",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "mute",
+    "category": "media",
+    "figmaComponentSetId": "8155:50365",
+    "figmaComponentSetName": "Media/Mute",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "pause",
+    "category": "media",
+    "figmaComponentSetId": "8155:50195",
+    "figmaComponentSetName": "Media/Pause",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "play",
+    "category": "media",
+    "figmaComponentSetId": "8155:50161",
+    "figmaComponentSetName": "Media/Play",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "play-button",
+    "category": "media",
+    "figmaComponentSetId": "8155:50382",
+    "figmaComponentSetName": "Media/Play - Button",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "random",
+    "category": "media",
+    "figmaComponentSetId": "8155:50467",
+    "figmaComponentSetName": "Media/Random",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "restart",
+    "category": "media",
+    "figmaComponentSetId": "8155:50511",
+    "figmaComponentSetName": "Media/Restart",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "rewind",
+    "category": "media",
+    "figmaComponentSetId": "8155:50246",
+    "figmaComponentSetName": "Media/Rewind",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "speaker",
+    "category": "media",
+    "figmaComponentSetId": "8155:50314",
+    "figmaComponentSetName": "Media/Speaker",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "speaker2",
+    "category": "media",
+    "figmaComponentSetId": "8155:50331",
+    "figmaComponentSetName": "Media/Speaker2",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "speaker3",
+    "category": "media",
+    "figmaComponentSetId": "8155:50348",
+    "figmaComponentSetName": "Media/Speaker3",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "stop",
+    "category": "media",
+    "figmaComponentSetId": "8155:50178",
+    "figmaComponentSetName": "Media/Stop",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "webinar",
+    "category": "media",
+    "figmaComponentSetId": "8155:50416",
+    "figmaComponentSetName": "Media/Webinar",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "card-view",
+    "category": "navigation",
+    "figmaComponentSetId": "17857:3565",
+    "figmaComponentSetName": "Navigation/card view",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "copy-new-window",
+    "category": "navigation",
+    "figmaComponentSetId": "8155:49524",
+    "figmaComponentSetName": "Navigation/Copy - New Window",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "dashboard",
+    "category": "navigation",
+    "figmaComponentSetId": "17857:3824",
+    "figmaComponentSetName": "Navigation/dashboard",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "external-link",
+    "category": "navigation",
+    "figmaComponentSetId": "8155:49507",
+    "figmaComponentSetName": "Navigation/External Link",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "gauge",
+    "category": "navigation",
+    "figmaComponentSetId": "8155:49421",
+    "figmaComponentSetName": "Navigation/Gauge",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "grid-view",
+    "category": "navigation",
+    "figmaComponentSetId": "8155:49472",
+    "figmaComponentSetName": "Navigation/Grid View",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "hamburger",
+    "category": "navigation",
+    "figmaComponentSetId": "8155:49481",
+    "figmaComponentSetName": "Navigation/Hamburger",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "home",
+    "category": "navigation",
+    "figmaComponentSetId": "8155:49490",
+    "figmaComponentSetName": "Navigation/Home",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "settings",
+    "category": "navigation",
+    "figmaComponentSetId": "8155:49455",
+    "figmaComponentSetName": "Navigation/Settings",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "settings-alternative",
+    "category": "navigation",
+    "figmaComponentSetId": "8155:49438",
+    "figmaComponentSetName": "Navigation/Settings - Alternative",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "support",
+    "category": "navigation",
+    "figmaComponentSetId": "8155:49380",
+    "figmaComponentSetName": "Navigation/Support",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "bell",
+    "category": "notifications",
+    "figmaComponentSetId": "8155:48618",
+    "figmaComponentSetName": "Notifications/Bell",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "error",
+    "category": "notifications",
+    "figmaComponentSetId": "17857:3406",
+    "figmaComponentSetName": "Notifications/Error",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "info",
+    "category": "notifications",
+    "figmaComponentSetId": "8155:48652",
+    "figmaComponentSetName": "Notifications/Info",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "prohibited",
+    "category": "notifications",
+    "figmaComponentSetId": "8155:48669",
+    "figmaComponentSetName": "Notifications/Prohibited",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "question",
+    "category": "notifications",
+    "figmaComponentSetId": "8155:48686",
+    "figmaComponentSetName": "Notifications/Question",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "success",
+    "category": "notifications",
+    "figmaComponentSetId": "8155:48703",
+    "figmaComponentSetName": "Notifications/Success",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "warning",
+    "category": "notifications",
+    "figmaComponentSetId": "8155:48720",
+    "figmaComponentSetName": "Notifications/Warning",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "advanced-m-rna",
+    "category": "science",
+    "figmaComponentSetId": "8155:50528",
+    "figmaComponentSetName": "Science/Advanced mRNA",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "antibodies",
+    "category": "science",
+    "figmaComponentSetId": "8155:50533",
+    "figmaComponentSetName": "Science/Antibodies",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "cell",
+    "category": "science",
+    "figmaComponentSetId": "8155:50543",
+    "figmaComponentSetName": "Science/Cell",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "clipboard-check",
+    "category": "science",
+    "figmaComponentSetId": "8155:50641",
+    "figmaComponentSetName": "Science/Clipboard - Check",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "copy-number-variation",
+    "category": "science",
+    "figmaComponentSetId": "8155:50548",
+    "figmaComponentSetName": "Science/Copy Number Variation",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "crispr-rna",
+    "category": "science",
+    "figmaComponentSetId": "8155:50538",
+    "figmaComponentSetName": "Science/CRISPR RNA",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "flask",
+    "category": "science",
+    "figmaComponentSetId": "8155:50553",
+    "figmaComponentSetName": "Science/Flask",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "gene-expression",
+    "category": "science",
+    "figmaComponentSetId": "8155:50570",
+    "figmaComponentSetName": "Science/Gene Expression",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "immuno-assays",
+    "category": "science",
+    "figmaComponentSetId": "8155:50575",
+    "figmaComponentSetName": "Science/Immuno assays",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "injection",
+    "category": "science",
+    "figmaComponentSetId": "8155:50580",
+    "figmaComponentSetName": "Science/Injection",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "injection-unknown",
+    "category": "science",
+    "figmaComponentSetId": "8155:50597",
+    "figmaComponentSetName": "Science/Injection Unknown",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "instrument",
+    "category": "science",
+    "figmaComponentSetId": "8155:50614",
+    "figmaComponentSetName": "Science/Instrument",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "microbe-detection-assays",
+    "category": "science",
+    "figmaComponentSetId": "8155:50631",
+    "figmaComponentSetName": "Science/Microbe Detection Assays",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "microscope",
+    "category": "science",
+    "figmaComponentSetId": "17857:3153",
+    "figmaComponentSetName": "Science/Microscope",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "mutation-detection",
+    "category": "science",
+    "figmaComponentSetId": "8155:50636",
+    "figmaComponentSetName": "Science/Mutation Detection",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "oligo",
+    "category": "science",
+    "figmaComponentSetId": "8155:50658",
+    "figmaComponentSetName": "Science/Oligo",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "peptide",
+    "category": "science",
+    "figmaComponentSetId": "8155:50663",
+    "figmaComponentSetName": "Science/Peptide",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "pipette",
+    "category": "science",
+    "figmaComponentSetId": "8155:50680",
+    "figmaComponentSetName": "Science/Pipette",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "plate",
+    "category": "science",
+    "figmaComponentSetId": "8155:50697",
+    "figmaComponentSetName": "Science/Plate",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "recombinant-fluorescent-proteins",
+    "category": "science",
+    "figmaComponentSetId": "8155:50719",
+    "figmaComponentSetName": "Science/Recombinant Fluorescent Proteins",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "rnai",
+    "category": "science",
+    "figmaComponentSetId": "8155:50714",
+    "figmaComponentSetName": "Science/RNAi",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "secondary-antibody",
+    "category": "science",
+    "figmaComponentSetId": "8155:50729",
+    "figmaComponentSetName": "Science/Secondary Antibody",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "small-rna-mi-rna",
+    "category": "science",
+    "figmaComponentSetId": "8155:50734",
+    "figmaComponentSetName": "Science/Small RNA miRNA",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "snp-genotyping",
+    "category": "science",
+    "figmaComponentSetId": "8155:50724",
+    "figmaComponentSetName": "Science/SNP Genotyping",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "tube",
+    "category": "science",
+    "figmaComponentSetId": "8155:50739",
+    "figmaComponentSetName": "Science/Tube",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "align-center",
+    "category": "text",
+    "figmaComponentSetId": "8155:49877",
+    "figmaComponentSetName": "Text/Align - Center",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "align-left",
+    "category": "text",
+    "figmaComponentSetId": "8155:49868",
+    "figmaComponentSetName": "Text/Align - Left",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "align-right",
+    "category": "text",
+    "figmaComponentSetId": "8155:49859",
+    "figmaComponentSetName": "Text/Align - Right",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "bold",
+    "category": "text",
+    "figmaComponentSetId": "18435:381",
+    "figmaComponentSetName": "Text/Bold",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "bulleted-list",
+    "category": "text",
+    "figmaComponentSetId": "8155:49850",
+    "figmaComponentSetName": "Text/Bulleted List",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "code-brackets",
+    "category": "text",
+    "figmaComponentSetId": "18435:346",
+    "figmaComponentSetName": "Text/Code Brackets",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "colour-picker",
+    "category": "text",
+    "figmaComponentSetId": "18431:69603",
+    "figmaComponentSetName": "Text/Colour Picker",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "erase-format",
+    "category": "text",
+    "figmaComponentSetId": "18435:367",
+    "figmaComponentSetName": "Text/Erase Format",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "inline-code",
+    "category": "text",
+    "figmaComponentSetId": "18435:339",
+    "figmaComponentSetName": "Text/Inline Code",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "italics",
+    "category": "text",
+    "figmaComponentSetId": "18435:353",
+    "figmaComponentSetName": "Text/Italics",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "justify",
+    "category": "text",
+    "figmaComponentSetId": "8155:49841",
+    "figmaComponentSetName": "Text/Justify",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "numbered-list",
+    "category": "text",
+    "figmaComponentSetId": "18435:332",
+    "figmaComponentSetName": "Text/Numbered List",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "quotation-closed",
+    "category": "text",
+    "figmaComponentSetId": "20615:54357",
+    "figmaComponentSetName": "Text/Quotation - Closed",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "quotation-open",
+    "category": "text",
+    "figmaComponentSetId": "8155:49830",
+    "figmaComponentSetName": "Text/Quotation - Open",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "redo-text",
+    "category": "text",
+    "figmaComponentSetId": "18435:325",
+    "figmaComponentSetName": "Text/Redo Text",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "strikethrough",
+    "category": "text",
+    "figmaComponentSetId": "18435:374",
+    "figmaComponentSetName": "Text/Strikethrough",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "underline",
+    "category": "text",
+    "figmaComponentSetId": "18435:360",
+    "figmaComponentSetName": "Text/Underline",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "undo-text",
+    "category": "text",
+    "figmaComponentSetId": "18435:318",
+    "figmaComponentSetName": "Text/Undo Text",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "circle",
+    "category": "tools",
+    "figmaComponentSetId": "17857:3800",
+    "figmaComponentSetName": "Tools/Circle",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "contrast",
+    "category": "tools",
+    "figmaComponentSetId": "8155:50065",
+    "figmaComponentSetName": "Tools/Contrast",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "crop",
+    "category": "tools",
+    "figmaComponentSetId": "8155:50143",
+    "figmaComponentSetName": "Tools/Crop",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "cut",
+    "category": "tools",
+    "figmaComponentSetId": "8155:50152",
+    "figmaComponentSetName": "Tools/Cut",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "drag-horizontal",
+    "category": "tools",
+    "figmaComponentSetId": "19717:7534",
+    "figmaComponentSetName": "Tools/Drag Horizontal",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "drag-vertical",
+    "category": "tools",
+    "figmaComponentSetId": "8155:49954",
+    "figmaComponentSetName": "Tools/Drag Vertical",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "enlarge",
+    "category": "tools",
+    "figmaComponentSetId": "8155:49980",
+    "figmaComponentSetName": "Tools/Enlarge",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "flashlight-off",
+    "category": "tools",
+    "figmaComponentSetId": "18463:11319",
+    "figmaComponentSetName": "Tools/Flashlight - Off",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "flashlight-on",
+    "category": "tools",
+    "figmaComponentSetId": "18463:11322",
+    "figmaComponentSetName": "Tools/Flashlight - On",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "focus",
+    "category": "tools",
+    "figmaComponentSetId": "8155:50134",
+    "figmaComponentSetName": "Tools/Focus",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "magic-wand",
+    "category": "tools",
+    "figmaComponentSetId": "17857:3372",
+    "figmaComponentSetName": "Tools/Magic Wand",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "magnetize",
+    "category": "tools",
+    "figmaComponentSetId": "8155:50083",
+    "figmaComponentSetName": "Tools/Magnetize",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "measure",
+    "category": "tools",
+    "figmaComponentSetId": "8155:50048",
+    "figmaComponentSetName": "Tools/Measure",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "move",
+    "category": "tools",
+    "figmaComponentSetId": "8155:49963",
+    "figmaComponentSetName": "Tools/Move",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "multi-instrument",
+    "category": "tools",
+    "figmaComponentSetId": "8155:49997",
+    "figmaComponentSetName": "Tools/Multi Instrument",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "pin",
+    "category": "tools",
+    "figmaComponentSetId": "8155:50117",
+    "figmaComponentSetName": "Tools/Pin",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "push-pin",
+    "category": "tools",
+    "figmaComponentSetId": "8155:50100",
+    "figmaComponentSetName": "Tools/Push Pin",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "quick-view",
+    "category": "tools",
+    "figmaComponentSetId": "18396:101191",
+    "figmaComponentSetName": "Tools/Quick View",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "resize-large",
+    "category": "tools",
+    "figmaComponentSetId": "8155:50031",
+    "figmaComponentSetName": "Tools/Resize - Large",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "resize-small",
+    "category": "tools",
+    "figmaComponentSetId": "8155:50014",
+    "figmaComponentSetName": "Tools/Resize - Small",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "target",
+    "category": "tools",
+    "figmaComponentSetId": "17857:3363",
+    "figmaComponentSetName": "Tools/Target",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "time",
+    "category": "tools",
+    "figmaComponentSetId": "17857:2899",
+    "figmaComponentSetName": "Tools/Time",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "tint",
+    "category": "tools",
+    "figmaComponentSetId": "8155:50074",
+    "figmaComponentSetName": "Tools/Tint",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "view-off",
+    "category": "tools",
+    "figmaComponentSetId": "8155:49920",
+    "figmaComponentSetName": "Tools/View - Off",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "view-on",
+    "category": "tools",
+    "figmaComponentSetId": "8155:49937",
+    "figmaComponentSetName": "Tools/View - On",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "zoom-in",
+    "category": "tools",
+    "figmaComponentSetId": "8155:49886",
+    "figmaComponentSetName": "Tools/Zoom - In",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "zoom-out",
+    "category": "tools",
+    "figmaComponentSetId": "8155:49903",
+    "figmaComponentSetName": "Tools/Zoom - Out",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "community",
+    "category": "users",
+    "figmaComponentSetId": "8155:48550",
+    "figmaComponentSetName": "Users/Community",
+    "sizes": [
+      16,
+      20,
+      24,
+      32,
+      56
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "crown",
+    "category": "users",
+    "figmaComponentSetId": "19842:7786",
+    "figmaComponentSetName": "Users/Crown",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "mono"
+    ]
+  },
+  {
+    "name": "engagement-settings",
+    "category": "users",
+    "figmaComponentSetId": "18783:30783",
+    "figmaComponentSetName": "Users/Engagement Settings",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "gender-female",
+    "category": "users",
+    "figmaComponentSetId": "8155:48584",
+    "figmaComponentSetName": "Users/Gender - Female",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "gender-male",
+    "category": "users",
+    "figmaComponentSetId": "8155:48601",
+    "figmaComponentSetName": "Users/Gender - Male",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "human",
+    "category": "users",
+    "figmaComponentSetId": "17857:3592",
+    "figmaComponentSetName": "Users/Human",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "negotiate",
+    "category": "users",
+    "figmaComponentSetId": "17857:3020",
+    "figmaComponentSetName": "Users/Negotiate",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "profile",
+    "category": "users",
+    "figmaComponentSetId": "8155:48499",
+    "figmaComponentSetName": "Users/Profile",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "profile-with-bg",
+    "category": "users",
+    "figmaComponentSetId": "18004:3427",
+    "figmaComponentSetName": "Users/Profile With BG",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold"
+    ]
+  },
+  {
+    "name": "user-add",
+    "category": "users",
+    "figmaComponentSetId": "8155:48516",
+    "figmaComponentSetName": "Users/User - Add",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "user-remove",
+    "category": "users",
+    "figmaComponentSetId": "8155:48533",
+    "figmaComponentSetName": "Users/User - Remove",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  },
+  {
+    "name": "vcard",
+    "category": "users",
+    "figmaComponentSetId": "8155:48567",
+    "figmaComponentSetName": "Users/Vcard",
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "styles": [
+      "bold",
+      "mono"
+    ]
+  }
+]

@@ -3,7 +3,9 @@
   "version": "0.1.0",
   "type": "module",
   "files": [
-    "dist"
+    "dist/eto-design-system.js",
+    "dist/eto-design-system.css",
+    "dist/types"
   ],
   "sideEffects": [
     "**/*.css"
@@ -18,6 +20,10 @@
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
+    "icons:normalize": "node scripts/normalize-icons.mjs",
+    "icons:compare-raster": "node scripts/compare-icon-rasters.mjs",
+    "icons:generate-map": "node scripts/generate-icon-map.mjs",
+    "test:icons": "node --test scripts/icon-component.test.mjs",
     "build:portal": "vite build",
     "build:library": "tsc -p tsconfig.lib.json && vite build --config vite.library.config.ts",
     "build": "npm run typecheck && npm run build:portal && npm run build:library",
@@ -28,12 +34,15 @@
     "react-dom": "^18.3.1 || ^19.0.0"
   },
   "devDependencies": {
-    "typescript": "^5.7.2",
-    "vite": "^6.0.5",
-    "@vitejs/plugin-react": "^4.7.0",
     "@types/react": "^19.1.8",
     "@types/react-dom": "^19.1.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "@xmldom/xmldom": "0.9.12",
+    "playwright": "1.66.0",
+    "pngjs": "7.0.0",
     "react": "^19.1.0",
-    "react-dom": "^19.1.0"
+    "react-dom": "^19.1.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
   }
 }
