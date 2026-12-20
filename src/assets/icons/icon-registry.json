@@ -231,6 +231,22 @@
     "status": "active"
   },
   {
+    "name": "cloud-offline",
+    "category": "actions",
+    "tags": [],
+    "styles": [
+      "bold"
+    ],
+    "sizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "figmaComponentSetId": "20745:10956",
+    "status": "active"
+  },
+  {
     "name": "cloud-download",
     "category": "actions",
     "tags": [],

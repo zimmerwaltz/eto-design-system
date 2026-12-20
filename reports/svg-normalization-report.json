@@ -1,6 +1,6 @@
 {
   "reportType": "ETO SVG normalization and before/after validation",
-  "generatedAt": "2026-12-12T13:13:04.369Z",
+  "generatedAt": "2026-12-20T17:59:11.626Z",
   "sourceRoot": "src/assets/icons/svg",
   "outputRoot": "src/assets/icons/normalized",
   "registry": "src/assets/icons/icon-registry.json",
@@ -26,12 +26,12 @@
     "noIdCleanup": true
   },
   "summary": {
-    "sourceAssets": 667,
-    "normalizedAssets": 667,
+    "sourceAssets": 668,
+    "normalizedAssets": 668,
     "countsByStyle": {
       "bold": {
-        "source": 327,
-        "normalized": 327
+        "source": 328,
+        "normalized": 328
       },
       "mono": {
         "source": 340,
@@ -39,13 +39,13 @@
       }
     },
     "registryCoverage": {
-      "componentSets": 400,
-      "uniqueNames": 400,
-      "uniqueFigmaComponentSetIds": 400,
+      "componentSets": 401,
+      "uniqueNames": 401,
+      "uniqueFigmaComponentSetIds": 401,
       "styleCounts": {
         "bold": {
-          "registryEntries": 327,
-          "sourceAssets": 327,
+          "registryEntries": 328,
+          "sourceAssets": 328,
           "missingAssets": [],
           "unregisteredAssets": []
         },
@@ -57,18 +57,18 @@
         }
       }
     },
-    "xmlWellFormed": 667,
-    "renderingRelevantStructureEquivalent": 667,
-    "rootAttributesPreserved": 667,
-    "pathGeometryAndAllOtherAttributesPreserved": 667,
+    "xmlWellFormed": 668,
+    "renderingRelevantStructureEquivalent": 668,
+    "rootAttributesPreserved": 668,
+    "pathGeometryAndAllOtherAttributesPreserved": 668,
     "missingOutputs": [],
     "extraOutputs": [],
     "viewBoxDistribution": {
-      "0 0 24 24": 663,
+      "0 0 24 24": 664,
       "0 0 12 24": 4
     },
     "rootDimensionDistribution": {
-      "24x24": 663,
+      "24x24": 664,
       "12x24": 4
     },
     "warnings": [
@@ -103,7 +103,7 @@
     ],
     "skippedAssets": [],
     "visualValidationMethod": "XML DOM equivalence after ignoring formatting whitespace and non-rendering comments/metadata; no raster pixel diff performed",
-    "registrySha256": "9727e3ecf9ebe72f9021d11eed0273401563d8ba340bec3854b6341bcf4e9c44"
+    "registrySha256": "947e7cfd74e9e2263bc54b9b7e4654fca6aef92d830bf09f67eb94028183151c"
   },
   "assets": [
     {
@@ -1868,6 +1868,30 @@
       "normalizedSha256": "8182a013bb6e09a9a69eec1365857611e9c36376d24de67fa6ace2d112bd4600",
       "sourceBytes": 646,
       "normalizedBytes": 648,
+      "transformationsConfigured": [
+        "remove XML comments",
+        "remove SVG metadata elements",
+        "format XML with two-space indentation and LF line endings"
+      ],
+      "transformationsApplied": [
+        {
+          "name": "deterministic-xml-formatting"
+        }
+      ],
+      "xmlWellFormed": true,
+      "renderingRelevantStructureEquivalent": true,
+      "rootAttributesPreserved": true,
+      "pathGeometryAndAllOtherAttributesPreserved": true,
+      "idsAndLocalReferencesPreserved": true,
+      "skipped": false,
+      "warnings": []
+    },
+    {
+      "asset": "bold/Cloud Offline.svg",
+      "sourceSha256": "355242263139feeee77f5325d5725392e1bbb3e8db78bb3af31e72839ff6f296",
+      "normalizedSha256": "7b21a35a3fdf824117069eadde6817ccef9bb233c7db6aa32c57d213ac18b0ce",
+      "sourceBytes": 667,
+      "normalizedBytes": 673,
       "transformationsConfigured": [
         "remove XML comments",
         "remove SVG metadata elements",
