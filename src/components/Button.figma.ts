@@ -30,8 +30,16 @@ const state = instance.getEnum("State", {
   Loading: "loading",
 });
 
+const leadingIcon = instance.getBoolean("Show Leading Icon")
+  ? ' leadingIcon="add"'
+  : "";
+const trailingIcon = instance.getBoolean("Show Trailing Icon")
+  ? ' trailingIcon="arrow-right"'
+  : "";
+const caret = instance.getBoolean("Show Caret") ? " caret" : "";
+
 export default {
-  example: figma.code`<Button type="${type}" size="${size}" state="${state}">Button</Button>`,
+  example: figma.code`<Button type="${type}" size="${size}" state="${state}"${leadingIcon}${trailingIcon}${caret}>Button</Button>`,
   imports: ['import { Button } from "eto-design-system";'],
   id: "eto-button",
 };

@@ -22,6 +22,16 @@
   min-height: var(--eto-scale-500);
 }
 
+.eto-button__label,
+.eto-button__leading-icon,
+.eto-button__trailing-icon,
+.eto-button__caret {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
 .eto-button--regular {
   height: var(--eto-scale-400);
   min-height: var(--eto-scale-400);

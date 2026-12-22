@@ -6,9 +6,11 @@ export type {
   ButtonSize,
   ButtonState,
   ButtonType,
+  ButtonIcon,
 } from "./components/Button";
 export { Icon } from "./components/Icon";
 export type { IconProps } from "./components/Icon";
+export type { IconName } from "./data/icon-map.generated";
 export { TextField } from "./components/TextField";
 export type {
   TextFieldAlignment,

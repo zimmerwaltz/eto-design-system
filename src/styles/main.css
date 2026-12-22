@@ -1306,6 +1306,13 @@ input:focus-visible {
   min-width: 0;
 }
 
+.button-icon-examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--eto-spacing-120);
+  margin-top: var(--eto-spacing-160);
+}
+
 .button-size-toggle {
   display: flex;
   flex: 0 0 auto;

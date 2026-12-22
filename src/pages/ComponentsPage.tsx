@@ -95,6 +95,11 @@ export function ComponentsPage() {
             <div className="button-common-setup">
               <p className="section-kicker">Common setup</p>
               <pre><code>{buttonSetupSnippet}</code></pre>
+              <div className="button-icon-examples">
+                <Button leadingIcon="add">Leading icon</Button>
+                <Button trailingIcon="arrow-right">Trailing icon</Button>
+                <Button caret>With caret</Button>
+              </div>
             </div>
             <div className="button-size-toggle">
               <span className="button-size-toggle__label">Button size</span>
