@@ -1,0 +1,112 @@
+.eto-login {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: var(--eto-spacing-240);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.eto-login__content {
+  width: min(100%, 32rem);
+}
+
+.eto-login__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--eto-spacing-480) var(--eto-spacing-640);
+  background: var(--eto-color-surface);
+  box-shadow: var(--eto-effect-drop-shadow-2dp);
+  text-align: center;
+}
+
+.eto-login__header {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--eto-spacing-240);
+}
+
+.eto-login__logo {
+  display: block;
+  width: auto;
+  height: var(--eto-scale-800);
+  object-fit: contain;
+}
+
+.eto-login__intro {
+  display: flex;
+  flex-direction: column;
+  gap: var(--eto-spacing-160);
+}
+
+.eto-login__title {
+  color: var(--eto-color-text-primary);
+}
+
+.eto-login__subtitle {
+  color: var(--eto-color-text-secondary);
+}
+
+.eto-login__actions {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: var(--eto-spacing-160);
+  margin-top: var(--eto-spacing-480);
+}
+
+.eto-login__actions .eto-login__button {
+  width: 100%;
+}
+
+.eto-login__separator {
+  display: flex;
+  align-items: center;
+  gap: var(--eto-spacing-80);
+  color: var(--eto-color-text-secondary);
+}
+
+.eto-login__separator > span:first-child,
+.eto-login__separator > span:last-child {
+  height: var(--eto-stroke-width-xs);
+  flex: 1;
+  background: var(--eto-color-border);
+}
+
+.eto-login__separator-label {
+  min-width: 1.125rem;
+}
+
+.eto-login__support {
+  display: flex;
+  flex-direction: column;
+  gap: var(--eto-spacing-80);
+  margin-top: var(--eto-spacing-480);
+}
+
+.eto-login__support-link {
+  color: var(--eto-color-accent);
+}
+
+.eto-login__footer {
+  display: grid;
+  min-height: 2.125rem;
+  place-items: center;
+  margin-top: 1.875rem;
+  color: var(--eto-color-text-inverse-subtle);
+  text-align: center;
+}
+
+@media (max-width: 47.9375rem) {
+  .eto-login {
+    padding: var(--eto-spacing-160);
+  }
+
+  .eto-login__card {
+    padding: var(--eto-spacing-480) var(--eto-spacing-240);
+  }
+}

@@ -23,6 +23,8 @@ export { EffectSpecimen } from "./components/EffectSpecimen";
 export type { EffectSpecimenProps } from "./components/EffectSpecimen";
 export { FilterTabs } from "./components/FilterTabs";
 export type { FilterTabsProps } from "./components/FilterTabs";
+export { LoginTemplate } from "./templates/Login";
+export type { LoginTemplateProps } from "./templates/Login";
 export { SpacingSpecimen } from "./components/SpacingSpecimen";
 export type { SpacingSpecimenProps } from "./components/SpacingSpecimen";
 export { StrokeSpecimen } from "./components/StrokeSpecimen";

@@ -609,6 +609,13 @@ Treat these principles as design evaluation tools rather than rigid rules.
 
 Do not introduce unnecessary decorative elements, gradients, shadows, animations or visual effects that conflict with the ETO Design System.
 
+### ETO Branding
+
+- Use ETO Design or ETO Design System branding in project implementations.
+- Do not carry external company names, logos, domains, support contacts, legal copy or brand colors from referenced designs into new ETO interfaces.
+- Replace external branding with ETO Design naming or neutral copy, and use existing ETO design tokens for color.
+- Apply this rule to future implementations unless the user explicitly requests another brand.
+
 ## 15. Accessibility Requirements
 
 Target WCAG 2.2 Level AA compliance.

@@ -6,6 +6,7 @@ import { IconographyPage } from "./pages/IconographyPage";
 import { SpacingPage } from "./pages/SpacingPage";
 import { StrokePage } from "./pages/StrokePage";
 import { TypographyPage } from "./pages/TypographyPage";
+import { LoginTemplate } from "./templates/Login";
 
 const pageTitles = {
   color: "Color",
@@ -13,6 +14,7 @@ const pageTitles = {
   effects: "Effects",
   "figma-variables": "Figma Variables",
   iconography: "Iconography",
+  login: "Login",
   spacing: "Spacing",
   stroke: "Stroke",
   typography: "Typography",
@@ -152,6 +154,10 @@ export function App() {
     toastTimeout.current = window.setTimeout(() => setToastMessage(""), 2400);
   };
 
+  if (activePage === "login") {
+    return <LoginTemplate />;
+  }
+
   return (
     <div className="site-shell">
       <a className="skip-link" href="#main-content">Skip to content</a>
@@ -183,6 +189,10 @@ export function App() {
             aria-current={activePage === "components" ? "page" : undefined}
           >
             Button
+          </a>
+          <p className="side-nav__label">Templates</p>
+          <a className="side-nav__link" href="#login">
+            Login
           </a>
         </nav>
         <div className="sidebar__footer">

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import type { CSSProperties } from "react";
 import { ColorSwatch } from "../components/ColorSwatch";
 import { FilterTabs } from "../components/FilterTabs";
@@ -8,7 +8,6 @@ import {
   contrastRatio,
   type ColorCollection,
 } from "../data/colors";
-import { registerColorTokens } from "../register-color-tokens";
 import { copyTextToClipboard, type CodeFormat } from "../ui";
 
 const contrastPairs = [
@@ -33,10 +32,6 @@ export function ColorPage({ onToast }: ColorPageProps) {
   const [activeRole, setActiveRole] = useState<string>("All");
   const [query, setQuery] = useState("");
   const [codeFormat, setCodeFormat] = useState<CodeFormat>("React JSX");
-
-  useEffect(() => {
-    registerColorTokens(document.documentElement);
-  }, []);
 
   const collections = useMemo(() => colorCollections.map((collection) => {
     const collectionTokens = colorTokens.filter((token) => token.collection === collection);
