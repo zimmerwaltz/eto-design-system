@@ -1,4 +1,15 @@
-import type { InputHTMLAttributes, ReactNode } from "react";
+import {
+  useId,
+  type InputHTMLAttributes,
+  type ReactNode,
+  type Ref,
+} from "react";
+import { Icon } from "./Icon";
+import type { IconName } from "../data/icon-map.generated";
+import {
+  ValidationMessage,
+  type ValidationMessageType,
+} from "./ValidationMessage";
 
 export type TextFieldState =
   | "placeholder"
@@ -20,25 +31,38 @@ export type TextFieldProps = Omit<
 > & {
   alignment?: TextFieldAlignment;
   state?: TextFieldState;
+  inputRef?: Ref<HTMLInputElement>;
   label?: ReactNode;
   placeholder?: string;
   requiredLabel?: boolean;
   errorMessage?: ReactNode;
+  validationMessage?: ReactNode;
+  validationType?: ValidationMessageType;
   tooltip?: ReactNode;
+  leadingIcon?: IconName | false | null;
+  trailingIcon?: IconName | false | null;
+  trailingAction?: ReactNode;
 };
 
 export function TextField({
   alignment = "default",
   state = "placeholder",
+  inputRef,
   label = "Change Text",
   placeholder = "Placeholder",
   required = true,
   requiredLabel,
   errorMessage = "Validation Message",
+  validationMessage,
+  validationType,
   tooltip,
+  leadingIcon,
+  trailingIcon,
+  trailingAction,
   className,
   id,
   disabled,
+  "aria-describedby": describedBy,
   value,
   defaultValue,
   ...props
@@ -46,6 +70,15 @@ export function TextField({
   const isDisabled = state === "disabled" || disabled;
   const isError =
     state === "error-placeholder" || state === "error-filled";
+  const hasValidationError = isError || validationType === "error";
+  const message = validationMessage ?? (isError ? errorMessage : undefined);
+  const messageType = validationType ?? (isError ? "error" : "neutral");
+  const hasMessage =
+    message !== undefined && message !== null && message !== false;
+  const generatedId = useId();
+  const validationId = hasMessage
+    ? `${id ?? generatedId}-validation`
+    : undefined;
   const isFilled =
     state === "filled" ||
     state === "hover-filled" ||
@@ -57,12 +90,19 @@ export function TextField({
     "eto-text-field",
     "eto-text-field--default",
     `eto-text-field--${state}`,
+    hasValidationError && "eto-text-field--validation-error",
     className,
   ]
     .filter(Boolean)
     .join(" ");
 
-  const inputClasses = ["eto-text-field__input"].join(" ");
+  const inputClasses = [
+    "eto-text-field__input",
+    leadingIcon && "eto-text-field__input--with-leading-icon",
+    (trailingIcon || trailingAction) && "eto-text-field__input--with-trailing-icon",
+  ]
+    .filter(Boolean)
+    .join(" ");
 
   return (
     <div className={classes} data-alignment={alignment}>
@@ -78,8 +118,14 @@ export function TextField({
         </label>
       )}
       <div className="eto-text-field__control">
+        {leadingIcon && (
+          <span className="eto-text-field__leading-icon" aria-hidden="true">
+            <Icon name={leadingIcon} size="sm" aria-hidden={true} />
+          </span>
+        )}
         <input
           {...props}
+          ref={inputRef}
           id={id}
           className={inputClasses}
           disabled={isDisabled}
@@ -87,18 +133,30 @@ export function TextField({
           value={value}
           defaultValue={isFilled ? defaultValue ?? "Text" : defaultValue}
           required={required}
-          aria-invalid={isError || undefined}
-          aria-describedby={isError ? `${id ?? "eto-text-field"}-error` : undefined}
+          aria-invalid={hasValidationError || undefined}
+          aria-describedby={
+            [describedBy, validationId].filter(Boolean).join(" ") || undefined
+          }
         />
+        {trailingIcon && (
+          <span className="eto-text-field__trailing-icon" aria-hidden="true">
+            <Icon name={trailingIcon} size="sm" aria-hidden={true} />
+          </span>
+        )}
+        {trailingAction && (
+          <span className="eto-text-field__trailing-action">
+            {trailingAction}
+          </span>
+        )}
       </div>
-      {isError && (
-        <p
-          className="eto-text-field__error"
-          id={`${id ?? "eto-text-field"}-error`}
-          role="alert"
+      {hasMessage && (
+        <ValidationMessage
+          className={messageType === "error" ? "eto-text-field__error" : undefined}
+          id={validationId}
+          type={messageType}
         >
-          {errorMessage}
-        </p>
+          {message}
+        </ValidationMessage>
       )}
       {state === "type-ahead-dropdown" && (
         <div className="eto-text-field__dropdown" role="listbox">

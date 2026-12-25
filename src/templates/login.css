@@ -33,7 +33,7 @@
 .eto-login__logo {
   display: block;
   width: auto;
-  height: var(--eto-scale-800);
+  height: var(--eto-scale-640);
   object-fit: contain;
 }
 
@@ -60,6 +60,10 @@
 }
 
 .eto-login__actions .eto-login__button {
+  width: 100%;
+}
+
+.eto-login__actions .eto-login__field {
   width: 100%;
 }
 

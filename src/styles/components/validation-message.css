@@ -1,0 +1,23 @@
+.eto-validation-message {
+  align-self: flex-start;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-family: var(--eto-font-family-primary);
+  font-size: var(--eto-font-body-xs-size);
+  line-height: var(--eto-font-body-xs-line-height);
+  text-align: left;
+}
+
+.eto-validation-message--neutral {
+  color: var(--eto-c-text-color-dark-1);
+}
+
+.eto-validation-message--error {
+  color: var(--eto-color-error);
+}
+
+.eto-validation-message--success {
+  color: var(--eto-color-success);
+}

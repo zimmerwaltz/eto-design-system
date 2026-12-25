@@ -17,6 +17,13 @@ export type {
   TextFieldProps,
   TextFieldState,
 } from "./components/TextField";
+export { PasswordField } from "./components/PasswordField";
+export type { PasswordFieldProps } from "./components/PasswordField";
+export { ValidationMessage } from "./components/ValidationMessage";
+export type {
+  ValidationMessageProps,
+  ValidationMessageType,
+} from "./components/ValidationMessage";
 export { ColorSwatch } from "./components/ColorSwatch";
 export type { ColorSwatchProps } from "./components/ColorSwatch";
 export { EffectSpecimen } from "./components/EffectSpecimen";
